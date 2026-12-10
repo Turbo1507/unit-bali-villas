@@ -64,7 +64,8 @@
   .cta-list .cta-b,.cta-card .cta-b{margin-top:24px;width:100%;height:44px;padding:0 16px;font-size:14px;line-height:18px}
   .cta-map{min-height:388px;padding:8px;display:flex;align-items:flex-end}
   .cta-card{width:100%;padding:24px;border-radius:7px}
-  .more .btn{width:100%}
+  .more{margin-top:24px}
+  .more .btn{width:100%;height:44px;padding:0 16px;font-size:14px;line-height:18px}
 }
 @media (min-width:640px) and (max-width:1023px){.pop{grid-template-columns:repeat(4,1fr);grid-template-rows:240px 200px}.pop-big{grid-column:1/-1}}
 @media (max-width:1023px){.lcs .lc:nth-child(n+3){display:none}}
