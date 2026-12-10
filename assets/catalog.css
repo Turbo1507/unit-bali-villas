@@ -1,0 +1,26 @@
+/* каталог */
+.cat-top{padding:56px 0 40px}
+.cat-head{display:flex;flex-direction:column;gap:16px;margin-bottom:40px}
+.applied{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.applied .chip .ic{margin-right:-2px}
+.cat-list{background:var(--st);padding:40px 0 var(--sec)}
+.cat-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:24px}
+.cat-n{--fs:24px;--lh:28px;font-weight:500;letter-spacing:-.015em}
+.cat-tools{display:flex;align-items:center;gap:16px}
+.cat-sort{width:200px}
+.view{display:flex;gap:8px}
+.more{display:flex;justify-content:center;margin-top:40px}
+@media (max-width:1023px){
+  .cat-top{padding:32px 0}
+  .cat-head{margin-bottom:24px}
+  .m-ctl{display:flex;align-items:center;gap:8px}
+  .m-ctl .view{margin-left:auto}
+  .applied{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:calc(-1*var(--gutter));padding-inline:var(--gutter)}
+  .applied::-webkit-scrollbar{display:none}
+  .applied .chip{flex:none}
+  .cat-list{padding:32px 0 var(--sec)}
+  .cat-n{--fs:20px;--lh:24px;letter-spacing:-.01em}
+  .more{margin-top:24px}
+  .more .btn{width:100%;height:44px;font-size:14px;line-height:18px}
+  .lcs .lc:nth-child(n+4){display:none}
+}

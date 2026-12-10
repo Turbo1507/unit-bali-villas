@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Sign in | UNIT. BALI VILLAS</title>
+<meta name="description" content="Sign in or create an account to save villas and message developers directly">
+<link rel="preload" href="assets/fonts/hn-roman.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/hn-medium.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/login.css">
+</head>
+<body>
+<!--HDR-->
+<main class="auth">
+<div class="auth-card">
+
+<form class="auth-p" id="p-signin" action="#" novalidate>
+<div class="auth-hd">
+<h1 class="t auth-t">Sign in or create an account</h1>
+<p class="t p16 mu">Save villas and message developers directly</p>
+</div>
+<div class="auth-f">
+<label class="t p14 u5" for="in-id">Email or ID</label>
+<div class="fld"><input id="in-id" type="text" autocomplete="username" placeholder="name@example.com"></div>
+</div>
+<button class="btn btn-blue btn-block" type="submit" data-go="buyer">Continue</button>
+<p class="t p14 mu auth-or">or</p>
+<div class="auth-alt">
+<button class="btn btn-white btn-block" type="button" data-wip>Sign in with phone number</button>
+<button class="btn btn-white btn-block" type="button" data-wip>Continue with Google</button>
+<button class="btn btn-white btn-block" type="button" data-wip>Continue with WhatsApp</button>
+</div>
+<div class="auth-ft">
+<p class="t p12 mu">By continuing, you accept the Terms of Use and Privacy Policy</p>
+<p class="t p14 mu">Need help? <a class="u5 auth-a" href="#wip">Contact support</a></p>
+<p class="t p14 mu">Just looking around? <a class="u5 auth-a" href="#wip">Sign in to the test account</a></p>
+</div>
+</form>
+
+<form class="auth-p" id="p-buyer" action="#" novalidate hidden>
+<button class="btn btn-44 btn-white btn-ic auth-back" type="button" data-go="signin" aria-label="Back">{{i:back}}</button>
+<div class="auth-hd">
+<h1 class="t auth-t">Create an account</h1>
+<p class="t p16 mu">Your phone number is your login</p>
+</div>
+<div class="auth-f">
+<p class="t p14 u5">I am</p>
+<div class="seg" role="group" aria-label="I am"><button type="button" aria-pressed="true">Buyer</button><button type="button" aria-pressed="false" data-go="seller">Seller</button></div>
+</div>
+<div class="auth-f">
+<label class="t p14 u5" for="b-ph">Phone number</label>
+<div class="fld fld-ph"><button class="ph-cc" type="button" data-wip>+62{{i:chev}}</button><input id="b-ph" type="tel" autocomplete="tel-national" placeholder="812 3456 7890"></div>
+<p class="t p14 mu auth-hint">We will send a code to WhatsApp or SMS</p>
+</div>
+<div class="auth-chk">
+<label class="chk chk-sm"><input type="checkbox"><span>Send me news about new projects and price drops</span></label>
+<label class="chk chk-sm"><input type="checkbox" data-accept><span>I accept the <a class="u5" href="#wip">Terms of Use</a>, <a class="u5" href="#wip">Privacy Policy</a> and personal data processing</span></label>
+</div>
+<button class="btn btn-blue btn-block btn-dis" type="submit" data-submit>Create account</button>
+<div class="auth-ft"><p class="t p14 mu">Need help? <a class="u5 auth-a" href="#wip">Contact support</a></p></div>
+</form>
+
+<form class="auth-p" id="p-seller" action="#" novalidate hidden>
+<button class="btn btn-44 btn-white btn-ic auth-back" type="button" data-go="signin" aria-label="Back">{{i:back}}</button>
+<div class="auth-hd">
+<h1 class="t auth-t">Create an account</h1>
+<p class="t p16 mu">List villas and projects as a developer or agency</p>
+</div>
+<div class="auth-f">
+<p class="t p14 u5">I am</p>
+<div class="seg" role="group" aria-label="I am"><button type="button" aria-pressed="false" data-go="buyer">Buyer</button><button type="button" aria-pressed="true">Seller</button></div>
+</div>
+<div class="auth-f">
+<label class="t p14 u5" for="s-co">Company name</label>
+<div class="fld"><input id="s-co" type="text" autocomplete="organization" placeholder="As in your registration"></div>
+</div>
+<div class="auth-f">
+<label class="t p14 u5" for="s-nib">Registration number (NIB)</label>
+<div class="fld"><input id="s-nib" type="text" inputmode="numeric" placeholder="13 digits"></div>
+</div>
+<div class="auth-f">
+<label class="t p14" for="s-web"><b class="u5">Website</b><span class="mu auth-opt">optional</span></label>
+<div class="fld"><input id="s-web" type="url" autocomplete="url" placeholder="example.com"></div>
+</div>
+<div class="auth-f">
+<label class="t p14 u5" for="s-ph">Phone number</label>
+<div class="fld fld-ph"><button class="ph-cc" type="button" data-wip>+62{{i:chev}}</button><input id="s-ph" type="tel" autocomplete="tel-national" placeholder="812 3456 7890"></div>
+<p class="t p14 mu auth-hint">We will send a code to WhatsApp or SMS</p>
+</div>
+<div class="auth-chk">
+<label class="chk chk-sm"><input type="checkbox" checked><span>Send me news about new projects and price drops</span></label>
+<label class="chk chk-sm"><input type="checkbox" data-accept checked><span>I accept the <a class="u5" href="#wip">Terms of Use</a>, <a class="u5" href="#wip">Privacy Policy</a> and personal data processing</span></label>
+</div>
+<button class="btn btn-blue btn-block" type="submit" data-submit>Create account</button>
+<div class="auth-ft"><p class="t p14 mu">Need help? <a class="u5 auth-a" href="#wip">Contact support</a></p></div>
+</form>
+
+</div>
+</main>
+<!--FTR-->
+<!--WIP-->
+<script src="assets/site.js" defer></script>
+<script src="assets/login.js" defer></script>
+</body>
+</html>

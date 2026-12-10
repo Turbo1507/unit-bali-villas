@@ -210,3 +210,33 @@ ul,ol{list-style:none}
   .lc-dev{order:7;margin-top:24px;align-self:flex-start}
   .lc-btns{order:8;margin-top:24px}
 }
+
+/* шапка на белом: нижняя линия */
+.hdr:not(.hdr-on-photo){border-bottom:1px solid var(--st)}
+
+/* чипы, сегменты, чекбоксы, поля */
+.chip{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 16px;border-radius:8px;background:var(--st);font-size:14px;font-weight:500;line-height:18px;white-space:nowrap;transition:background-color .2s,color .2s}
+.chip:hover{background:#E4E4E3}
+.chip.on,.chip[aria-pressed="true"]{background:var(--gr);color:var(--wh)}
+.chip .ic{width:16px;height:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.seg{display:flex;padding:4px;gap:4px;border-radius:10px;background:var(--st)}
+.seg button{flex:1;display:flex;align-items:center;justify-content:center;height:48px;padding:0 16px;border-radius:8px;border:1px solid transparent;font-size:16px;font-weight:500;line-height:20px;color:var(--mu);transition:color .2s,background-color .2s}
+.seg button:hover{color:var(--gr)}
+.seg button[aria-pressed="true"]{background:var(--wh);border-color:var(--il);color:var(--gr)}
+.seg-44{width:160px}
+.seg-44 button{height:36px;font-size:14px;line-height:18px}
+.sel.on{border-color:var(--gr)}
+.fld{display:flex;align-items:center;gap:8px;height:56px;padding:0 16px;border:1px solid var(--il);border-radius:10px;background:var(--wh);transition:border-color .2s}
+.fld:focus-within{border-color:var(--gr)}
+.fld input{flex:1;min-width:0;width:100%;border:0;outline:0;background:none;font:inherit;font-size:16px;line-height:20px;color:var(--gr)}
+.fld input::placeholder{color:var(--mu)}
+.fld .ic{color:var(--gr)}
+.chk{display:flex;align-items:center;gap:12px;font-size:16px;line-height:20px;cursor:pointer}
+.chk input{appearance:none;-webkit-appearance:none;width:20px;height:20px;border:1px solid var(--il);border-radius:5px;background:var(--wh) no-repeat center/16px;flex:none;cursor:pointer;transition:background-color .2s,border-color .2s}
+.chk input:checked{background-color:var(--bl);border-color:var(--bl);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E")}
+.badge{display:grid;place-items:center;min-width:20px;height:20px;padding:0 6px;border-radius:6px;background:var(--bl);color:var(--wh);font-size:12px;font-weight:500;line-height:16px}
+.lbl{font-size:16px;font-weight:500;line-height:20px}
+
+@media (min-width:1024px){.m-only{display:none!important}}
+@media (max-width:1023px){.d-only{display:none!important}}

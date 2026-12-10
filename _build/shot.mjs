@@ -25,11 +25,12 @@ for (const pg of pl.split(',')) for (const w of wl.split(',').map(Number)) {
   p.on('response', r => { if (r.status() >= 400) bad.push(r.status() + ' ' + r.url()); });
   p.on('pageerror', e => bad.push('JS ' + e.message));
   await p.setViewport({ width: w, height: w < 600 ? 844 : 900, deviceScaleFactor: 1 });
-  await p.goto(`http://localhost:${port}/${pg}.html`, { waitUntil: 'networkidle0' });
+  await p.goto(`http://localhost:${port}/${pg}.html${process.env.HASH||""}`, { waitUntil: 'networkidle0' });
   await p.evaluate(() => document.fonts.ready);
   await p.evaluate(async () => { for (const i of document.querySelectorAll('img[loading=lazy]')) i.loading = 'eager'; await new Promise(r => setTimeout(r, 400)); });
+  if (process.env.CLICK) { for (const c of process.env.CLICK.split('|')) { await p.evaluate(c => { const el = [...document.querySelectorAll(c)].find(e => e.offsetParent); el && el.click(); }, c); await new Promise(r => setTimeout(r, 200)); } }
   const sw = await p.evaluate(() => document.documentElement.scrollWidth);
-  await p.screenshot({ path: path.join(out, `${pg}-${w}.png`), fullPage: full === '1' });
+  await p.screenshot({ path: path.join(out, `${pg}-${w}${process.env.SUF||""}.png`), fullPage: full === '1' });
   rep.push(`${pg} ${w}: scrollW ${sw}${sw > w ? ' OVERFLOW' : ''}${bad.length ? ' BAD ' + bad.join(' | ') : ''}`);
   await p.close();
 }

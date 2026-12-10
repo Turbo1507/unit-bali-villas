@@ -63,7 +63,9 @@ const card = d => {
 };
 for (const f of fs.readdirSync(src).filter(f => f.endsWith('.html'))) {
   let s = fs.readFileSync(path.join(src, f), 'utf8');
+  s = s.replace(/<!--PART:([a-z0-9-]+)-->/g, (_, n) => fs.readFileSync(path.join(root, '_build', 'parts', n + '.html'), 'utf8'));
   s = s.replace(/<!--LC:(\{[\s\S]*?\})-->/g, (_, j) => card(JSON.parse(j)));
+  s = s.replace('</title>', '</title>\n<link rel="icon" href="data:,">');
   s = s.replace('<!--HDR:photo-->', hdr(true)).replace('<!--HDR-->', hdr(false)).replace('<!--FTR-->', ftr).replace('<!--WIP-->', wip);
   s = s.replace(/\{\{i:([a-z0-9-]+)(?::([a-z0-9 -]+))?\}\}/g, (_, id, cls) => I(id, cls || ''));
   const have = new Set(fs.readdirSync(src).filter(x => x.endsWith('.html')));

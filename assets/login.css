@@ -1,0 +1,26 @@
+/* вход и регистрация */
+.auth{background:var(--st);padding:120px var(--gutter)}
+.auth-card{width:480px;max-width:100%;margin:0 auto;padding:48px 40px;border-radius:15px;background:var(--wh)}
+.auth-p{display:flex;flex-direction:column;gap:24px}
+.auth-p[hidden]{display:none}
+.auth-hd{display:flex;flex-direction:column;gap:16px}
+.auth-t{--fs:28px;--lh:32px;font-weight:700;letter-spacing:-.015em}
+.auth-f{display:flex;flex-direction:column;gap:8px}
+.auth-f+.auth-f{margin-top:-8px}
+.auth-f+.btn{margin-top:-8px}
+.auth-or{text-align:center}
+.auth-alt{display:flex;flex-direction:column;gap:8px}
+.auth-ft{display:flex;flex-direction:column;gap:16px;text-align:center}
+.auth-a{color:var(--gr)}
+.auth-a:hover{color:var(--bl)}
+.auth-back{align-self:flex-start}
+.auth-opt{margin-left:8px}
+.auth-chk{display:flex;flex-direction:column;gap:16px}
+.chk-sm{align-items:flex-start;font-size:14px;line-height:20px}
+.chk-sm a:hover{color:var(--bl)}
+.fld-ph{gap:16px}
+.ph-cc{display:flex;align-items:center;gap:4px;font-size:16px;line-height:20px;color:var(--gr)}
+@media (max-width:1023px){
+  .auth{background:var(--wh);padding:32px var(--gutter) 60px}
+  .auth-card{width:100%;padding:0;border-radius:0}
+}
