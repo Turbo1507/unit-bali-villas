@@ -48,7 +48,7 @@ const card = d => {
 <div class="lc-tr"><h3 class="t lc-title"><a href="${d.href || 'listing.html'}">${d.title}</a></h3><span class="lc-loc lc-loc-m">${I('pin', 'ic16')}<span class="t p14">${d.loc}</span></span></div>
 <ul class="facts lc-facts">${fx.map(([i, t]) => `<li class="fact">${I(i)}<span>${t}</span></li>`).join('')}</ul>
 <p class="lc-loc lc-loc-d">${I('pin', 'ic16')}<span class="t p16">${d.loc}</span></p>
-<p class="t p16 lc-desc">${U(d.desc)}</p>
+<p class="t p16 lc-desc" data-clamp="2">${U(d.desc)}</p>
 <ul class="tags lc-tags">${d.tags.map(t => `<li class="tag">${t}</li>`).join('')}</ul>
 <a class="dev-chip lc-dev" href="agency.html"><span class="ava">U.</span><span><b class="u5">UNIT.</b>DEVELOPER</span>${I('chevR', 'ic16')}</a>
 </div>

@@ -29,6 +29,7 @@ for (const pg of pl.split(',')) for (const w of wl.split(',').map(Number)) {
   await p.evaluate(() => document.fonts.ready);
   await p.evaluate(async () => { for (const i of document.querySelectorAll('img[loading=lazy]')) i.loading = 'eager'; await new Promise(r => setTimeout(r, 400)); });
   if (process.env.CLICK) { for (const c of process.env.CLICK.split('|')) { await p.evaluate(c => { const el = [...document.querySelectorAll(c)].find(e => e.offsetParent); el && el.click(); }, c); await new Promise(r => setTimeout(r, 200)); } }
+  if (process.env.EVAL) rep.push(pg + " " + w + " " + JSON.stringify(await p.evaluate(process.env.EVAL)));
   const sw = await p.evaluate(() => document.documentElement.scrollWidth);
   if (process.env.SEL) { const el = await p.$(process.env.SEL); await el.screenshot({ path: path.join(out, `${pg}-${w}-sel.png`) }); } else await p.screenshot({ path: path.join(out, `${pg}-${w}${process.env.SUF||""}.png`), fullPage: full === '1' });
   rep.push(`${pg} ${w}: scrollW ${sw}${sw > w ? ' OVERFLOW' : ''}${bad.length ? ' BAD ' + bad.join(' | ') : ''}`);
