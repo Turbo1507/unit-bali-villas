@@ -135,12 +135,10 @@ ul,ol{list-style:none}
 /* плашка Work In Progress */
 .wip{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(58,58,58,.5)}
 .wip.on{display:flex}
-.wip-card{position:relative;width:100%;max-width:440px;padding:48px 40px;border-radius:15px;background:var(--wh);display:flex;flex-direction:column;align-items:flex-start;gap:16px}
-.wip-card .btn{margin-top:16px}
-.wip-x{position:absolute;top:16px;right:16px;width:44px;height:44px;border-radius:10px;display:grid;place-items:center}
-.wip-x:hover{background:var(--st)}
-.wip-ic{width:56px;height:56px;border-radius:10px;background:var(--blt);color:var(--bl);display:grid;place-items:center;margin-bottom:8px}
-@media (max-width:1023px){.wip-card{padding:32px 24px}}
+.wip-card{width:100%;max-width:360px;padding:32px;border-radius:15px;background:var(--wh);display:flex;flex-direction:column;align-items:flex-start;gap:16px}
+.wip-t{--fs:24px;--lh:28px;font-weight:700;letter-spacing:-.02em}
+.wip-card .btn{margin-top:8px}
+@media (max-width:1023px){.wip-card{padding:24px}}
 
 /* синяя карточка с переливом, как на unithotels */
 .blue{position:relative;overflow:hidden;isolation:isolate;background:var(--bl);color:var(--wh)}

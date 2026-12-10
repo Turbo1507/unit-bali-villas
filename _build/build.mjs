@@ -27,11 +27,9 @@ const ftr = `<footer class="ftr"><div class="container">
 <p class="t p14 ftr-copy">© 2026 <b class="u5">UNIT.</b> BALI VILLAS</p>
 </div></footer>`;
 const wip = `<div class="wip" id="wip" role="dialog" aria-modal="true" aria-labelledby="wip-t" hidden><div class="wip-card">
-<button class="wip-x" type="button" data-close aria-label="Close">${I('close', 'ic24')}</button>
-<span class="wip-ic">${I('hardhat', 'ic28')}</span>
-<h2 class="t h3" id="wip-t">Work In Progress</h2>
-<p class="t p16 mu">This page is still being designed. It will appear here soon</p>
-<button class="btn btn-blue" type="button" data-close>Back to the page</button>
+<h2 class="t wip-t" id="wip-t">Work In Progress</h2>
+<p class="t p16 mu">This page is not ready yet</p>
+<button class="btn btn-44 btn-white" type="button" data-close>Close</button>
 </div></div>`;
 const U = s => s.replace(/UNIT\./g, '<b class="u5">UNIT.</b>');
 // широкая карточка объекта (каталог, главная, ЖК, агентство)
