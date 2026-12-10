@@ -142,9 +142,9 @@ ul,ol{list-style:none}
 
 /* синяя карточка с переливом, как на unithotels */
 .blue{position:relative;overflow:hidden;isolation:isolate;background:var(--bl);color:var(--wh)}
-.blue>.blob{position:absolute;border-radius:50%;filter:blur(81px);z-index:-1;pointer-events:none}
-.blue>.grain{position:absolute;inset:0;z-index:-1;background:url(img/d76f484f13.png) repeat;background-size:200px;opacity:.2;pointer-events:none}
-@media (max-width:1023px){.blue>.blob{filter:blur(43px)}}
+.blue>.blob{position:absolute;border-radius:50%;filter:blur(40px);z-index:-1;pointer-events:none}
+.blue>.grain{position:absolute;inset:0;z-index:-1;background:url(img/d76f484f13.png) repeat;background-size:100px;opacity:.2;mix-blend-mode:overlay;pointer-events:none}
+@media (max-width:1023px){.blue>.blob{filter:blur(21px)}}
 
 /* фото на всю площадь */
 .ph{position:relative;overflow:hidden;background:var(--st)}
