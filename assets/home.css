@@ -1,0 +1,70 @@
+/* главная */
+.hero{position:relative;height:800px;color:var(--wh);display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:40px;isolation:isolate}
+.hero-bg{position:absolute;inset:0;z-index:-1;background:var(--gr)}
+.hero-bg::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.3)}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:56px}
+.hero-txt{display:flex;flex-direction:column;gap:32px}
+.hero-cap{display:flex;flex-direction:column;align-items:flex-end;gap:16px;text-align:right}
+.dots{display:flex;gap:8px}
+.dots i{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.4)}
+.dots i.on{background:var(--wh)}
+
+.search{display:grid;grid-template-columns:minmax(120px,160fr) minmax(0,252fr) minmax(0,220fr) minmax(0,200fr) auto minmax(192px,auto);gap:8px;padding:8px;border-radius:15px;background:var(--wh);color:var(--gr)}
+.search .sel{min-width:0}
+.s-bed{padding:0 8px 0 16px}
+.bed-n{display:flex;gap:4px}
+.bed-n button{width:40px;height:40px;border-radius:8px;background:var(--st);font-size:14px;font-weight:500;line-height:18px;transition:background-color .2s,color .2s}
+.bed-n button:hover{background:var(--il)}
+.bed-n button[aria-pressed="true"]{background:var(--gr);color:var(--wh)}
+
+.more{display:flex;justify-content:center;margin-top:40px}
+
+.pop{display:grid;grid-template-columns:minmax(0,672fr) minmax(0,328fr) minmax(0,328fr);grid-template-rows:240px 240px;gap:16px}
+.pop-t{position:relative;overflow:hidden;border-radius:15px;color:var(--wh);isolation:isolate;padding:32px}
+.pop-t>.ph{position:absolute;inset:0;z-index:-1;background:var(--gr)}
+.pop-t>.ph::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.4)}
+.pop-t>.ph img{transition:transform .5s}
+.pop-t:hover>.ph img{transform:scale(1.04)}
+.pop-big{grid-row:1/3}
+.pop-tx{display:flex;flex-direction:column;gap:16px}
+.pop-sub{max-width:360px}
+.pop-go{position:absolute;right:32px;bottom:32px;width:44px;height:44px;border-radius:10px;background:var(--wh);color:var(--gr);display:grid;place-items:center}
+
+.cta{padding-bottom:var(--sec)}
+.cta-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.cta-list{border-radius:15px;padding:48px;min-height:269px;display:flex;flex-direction:column;align-items:flex-start}
+.cta-p{--mt:16px;max-width:440px}
+.cta-list .cta-b{margin-top:48px}
+.cta-map{position:relative;overflow:hidden;border-radius:15px;padding:24px;min-height:269px;isolation:isolate}
+.cta-map>.ph{position:absolute;inset:0;z-index:-1}
+.cta-card{width:400px;max-width:100%;padding:32px;border-radius:10px;background:var(--wh);display:flex;flex-direction:column;align-items:flex-start}
+.cta-card .cta-p{max-width:336px}
+.cta-card .cta-b{margin-top:32px}
+
+@media (max-width:1023px){
+  .hero{height:664px;padding-bottom:24px}
+  .hero-row{margin-bottom:32px}
+  .hero-txt{gap:24px}
+  .hero-cap{display:none}
+  .search{grid-template-columns:1fr}
+  .s-deal,.s-price,.s-bed{display:none}
+  .search .s-go{width:100%}
+  .pop{grid-template-columns:1fr 1fr;grid-template-rows:200px 160px 160px;gap:8px}
+  .pop-big{grid-row:auto;grid-column:1/-1;padding:24px}
+  .pop-big .pop-tx{gap:8px}
+  .pop-big .pop-sub{--fs:14px;--lh:18px;max-width:310px}
+  .pop-t{padding:16px}
+  .pop-t .h4{--fs:16px;--lh:20px;font-weight:500;letter-spacing:0}
+  .pop-big .h3{--fs:24px;--lh:28px}
+  .pop-go{width:32px;height:32px;border-radius:8px;right:16px;bottom:16px}
+  .pop-go .ic{width:16px;height:16px}
+  .pop-big .pop-go{right:24px;bottom:24px}
+  .cta-grid{grid-template-columns:1fr}
+  .cta-list{padding:32px 24px;min-height:0}
+  .cta-list .cta-b,.cta-card .cta-b{margin-top:24px;width:100%;height:44px;padding:0 16px;font-size:14px;line-height:18px}
+  .cta-map{min-height:388px;padding:8px;display:flex;align-items:flex-end}
+  .cta-card{width:100%;padding:24px;border-radius:7px}
+  .more .btn{width:100%}
+}
+@media (min-width:640px) and (max-width:1023px){.pop{grid-template-columns:repeat(4,1fr);grid-template-rows:240px 200px}.pop-big{grid-column:1/-1}}
+@media (max-width:1023px){.lcs .lc:nth-child(n+3){display:none}}
