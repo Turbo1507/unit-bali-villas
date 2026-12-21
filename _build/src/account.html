@@ -1,0 +1,15 @@
+<!--HEAD:My account|Requests, saved searches and profile|catalog,listing,account-->
+<body>
+<!--HDR-->
+<main class="ac" id="acc">
+<section class="sx sx-h" id="top"><div class="container"><div class="sh"><h1 class="t h2">My account</h1></div>
+<nav class="tabs" aria-label="Account"><a class="chip" href="#requests" data-tab="requests">Requests</a><a class="chip" href="#searches" data-tab="searches">Saved searches</a><a class="chip" href="favourites.html">Favourites</a><a class="chip" href="#profile" data-tab="profile">Profile</a></nav>
+<div data-pane="requests"><ul class="rqs" id="reqs"></ul></div>
+<div data-pane="searches" hidden><ul class="rqs" id="srch"></ul></div>
+<div data-pane="profile" hidden><form class="pfm" id="prof" novalidate><div class="f"><label class="t p14 u5" for="p1">Your name</label><div class="fld"><input id="p1" name="name" autocomplete="name"></div><p class="err" hidden></p></div><div class="f"><label class="t p14 u5" for="p2">Phone</label><div class="fld"><input id="p2" name="tel" type="tel" autocomplete="tel" placeholder="+62 812 3456 7890"></div></div><div class="f"><label class="t p14 u5" for="p3">Email</label><div class="fld"><input id="p3" name="mail" type="email" autocomplete="email" placeholder="name@example.com"></div><p class="err" hidden></p></div><div class="pfm-n"><p class="t p16 u5">Notifications</p><label class="chk chk-sm"><input type="checkbox" name="n1"><span>New properties for my saved searches</span></label><label class="chk chk-sm"><input type="checkbox" name="n2"><span>Price changes in favourites</span></label><p class="t p14 mu">Emails start after launch, we keep your choice</p></div><button class="btn btn-blue" type="submit">Save changes</button><a class="t p14 u5 pfm-l" href="login.html#reset">Change password</a><button class="t p14 u5 pfm-l" type="button" data-out>Sign out</button></form></div>
+</div></section>
+</main>
+<!--FTR-->
+<!--JS:account-->
+</body>
+</html>

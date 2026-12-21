@@ -1,19 +1,7 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
-<title>Sign in | UNIT. BALI VILLAS</title>
-<meta name="description" content="Sign in or create an account to save villas and message developers directly">
-<link rel="preload" href="assets/fonts/hn-roman.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/hn-medium.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css">
-<link rel="stylesheet" href="assets/login.css">
-</head>
+<!--HEAD:Sign in|Sign in or create an account to save villas and message developers directly|login-->
 <body>
 <!--HDR-->
-<main class="auth">
+<main class="auth"><section id="top">
 <div class="auth-card">
 
 <form class="auth-p" id="p-signin" action="#" novalidate>
@@ -21,23 +9,23 @@
 <h1 class="t auth-t">Sign in or create an&nbsp;account</h1>
 <p class="t p16 mu">Save villas and message developers directly</p>
 </div>
-<div class="auth-f">
+<div class="auth-f f">
 <label class="t p14 u5" for="in-id">Email or ID</label>
-<div class="fld"><input id="in-id" type="text" autocomplete="username" placeholder="name@example.com"></div>
+<div class="fld"><input id="in-id" type="text" autocomplete="username" placeholder="name@example.com"></div><p class="err" hidden></p>
 </div>
 <div class="auth-main">
-<button class="btn btn-blue btn-block" type="submit" data-go="buyer">Continue</button>
-<a class="t p14 u5 auth-a auth-test" href="#wip">Sign in to the test account</a>
+<button class="btn btn-blue btn-block" type="submit">Continue</button>
+<div class="auth-2"><a class="t p14 u5 auth-a" href="#reset" data-go="reset">Forgot your password?</a><a class="t p14 u5 auth-a" href="account.html" data-test>Test account</a></div>
 </div>
 <p class="t p14 mu auth-or">or</p>
 <div class="auth-alt">
-<button class="btn btn-white btn-block" type="button" data-wip>Sign in with phone number</button>
-<button class="btn btn-white btn-block" type="button" data-wip>Continue with Google</button>
-<button class="btn btn-white btn-block" type="button" data-wip>Continue with WhatsApp</button>
+<button class="btn btn-white btn-block" type="button" data-go="buyer">Continue with phone number</button>
+<button class="btn btn-white btn-block" type="button" data-soon>Continue with Google</button>
+<button class="btn btn-white btn-block" type="button" data-soon>Continue with WhatsApp</button>
 </div>
 <div class="auth-ft">
 <p class="t p12 mu">By continuing, you accept the Terms of Use and Privacy Policy</p>
-<p class="t p14 mu">Need help? <a class="u5 auth-a" href="#wip">Contact support</a></p>
+<p class="t p14 mu">Need help? <button class="u5 auth-a" type="button" data-feedback>Contact support</button></p>
 </div>
 </form>
 
@@ -47,21 +35,21 @@
 <h1 class="t auth-t">Create an account</h1>
 <p class="t p16 mu">Your phone number is your login</p>
 </div>
-<div class="auth-f">
+<div class="auth-f f">
 <p class="t p14 u5">I am</p>
 <div class="seg" role="group" aria-label="I am"><button type="button" aria-pressed="true">Buyer</button><button type="button" aria-pressed="false" data-go="seller">Seller</button></div>
 </div>
-<div class="auth-f">
+<div class="auth-f f">
 <label class="t p14 u5" for="b-ph">Phone number</label>
-<div class="fld fld-ph"><button class="ph-cc" type="button" data-wip>+62{{i:chev}}</button><input id="b-ph" type="tel" autocomplete="tel-national" placeholder="812 3456 7890"></div>
+<div class="fld fld-ph"><span class="ph-cc">+62</span><input id="b-ph" type="tel" autocomplete="tel-national" placeholder="812 3456 7890"></div><p class="err" hidden></p>
 <p class="t p14 mu auth-hint">We will send a code to WhatsApp or SMS</p>
 </div>
 <div class="auth-chk">
 <label class="chk chk-sm"><input type="checkbox"><span>Send me news about new projects and price drops</span></label>
-<label class="chk chk-sm"><input type="checkbox" data-accept><span>I accept the <a class="u5" href="#wip">Terms of Use</a>, <a class="u5" href="#wip">Privacy Policy</a> and personal data processing</span></label>
+<label class="chk chk-sm"><input type="checkbox" data-accept><span>I accept the <b class="u5">Terms of Use</b>, <b class="u5">Privacy Policy</b> and personal data processing</span></label>
 </div>
 <button class="btn btn-blue btn-block btn-dis" type="submit" data-submit>Create account</button>
-<div class="auth-ft"><p class="t p14 mu">Need help? <a class="u5 auth-a" href="#wip">Contact support</a></p></div>
+<div class="auth-ft"><p class="t p14 mu">Need help? <button class="u5 auth-a" type="button" data-feedback>Contact support</button></p></div>
 </form>
 
 <form class="auth-p" id="p-seller" action="#" novalidate hidden>
@@ -70,40 +58,52 @@
 <h1 class="t auth-t">Create an account</h1>
 <p class="t p16 mu">List villas and projects as a developer or agency</p>
 </div>
-<div class="auth-f">
+<div class="auth-f f">
 <p class="t p14 u5">I am</p>
 <div class="seg" role="group" aria-label="I am"><button type="button" aria-pressed="false" data-go="buyer">Buyer</button><button type="button" aria-pressed="true">Seller</button></div>
 </div>
-<div class="auth-f">
+<div class="auth-f f">
 <label class="t p14 u5" for="s-co">Company name</label>
-<div class="fld"><input id="s-co" type="text" autocomplete="organization" placeholder="As in your registration"></div>
+<div class="fld"><input id="s-co" type="text" autocomplete="organization" placeholder="As in your registration"></div><p class="err" hidden></p>
 </div>
-<div class="auth-f">
+<div class="auth-f f">
 <label class="t p14 u5" for="s-nib">Registration number (NIB)</label>
-<div class="fld"><input id="s-nib" type="text" inputmode="numeric" placeholder="13 digits"></div>
+<div class="fld"><input id="s-nib" type="text" inputmode="numeric" placeholder="13 digits"></div><p class="err" hidden></p>
 </div>
-<div class="auth-f">
+<div class="auth-f f">
 <label class="t p14" for="s-web"><b class="u5">Website</b><span class="mu auth-opt">optional</span></label>
 <div class="fld"><input id="s-web" type="url" autocomplete="url" placeholder="example.com"></div>
 </div>
-<div class="auth-f">
+<div class="auth-f f">
 <label class="t p14 u5" for="s-ph">Phone number</label>
-<div class="fld fld-ph"><button class="ph-cc" type="button" data-wip>+62{{i:chev}}</button><input id="s-ph" type="tel" autocomplete="tel-national" placeholder="812 3456 7890"></div>
+<div class="fld fld-ph"><span class="ph-cc">+62</span><input id="s-ph" type="tel" autocomplete="tel-national" placeholder="812 3456 7890"></div><p class="err" hidden></p>
 <p class="t p14 mu auth-hint">We will send a code to WhatsApp or SMS</p>
 </div>
 <div class="auth-chk">
-<label class="chk chk-sm"><input type="checkbox" checked><span>Send me news about new projects and price drops</span></label>
-<label class="chk chk-sm"><input type="checkbox" data-accept checked><span>I accept the <a class="u5" href="#wip">Terms of Use</a>, <a class="u5" href="#wip">Privacy Policy</a> and personal data processing</span></label>
+<label class="chk chk-sm"><input type="checkbox" ><span>Send me news about new projects and price drops</span></label>
+<label class="chk chk-sm"><input type="checkbox" data-accept ><span>I accept the <b class="u5">Terms of Use</b>, <b class="u5">Privacy Policy</b> and personal data processing</span></label>
 </div>
-<button class="btn btn-blue btn-block" type="submit" data-submit>Create account</button>
-<div class="auth-ft"><p class="t p14 mu">Need help? <a class="u5 auth-a" href="#wip">Contact support</a></p></div>
+<button class="btn btn-blue btn-block btn-dis" type="submit" data-submit>Create account</button>
+<div class="auth-ft"><p class="t p14 mu">Need help? <button class="u5 auth-a" type="button" data-feedback>Contact support</button></p></div>
+</form>
+
+<form class="auth-p" id="p-code" action="#" novalidate hidden>
+<button class="btn btn-44 btn-white btn-ic auth-back" type="button" data-go="signin" aria-label="Back">{{i:back}}</button>
+<div class="auth-hd"><h1 class="t auth-t">Enter the code</h1><p class="t p16 mu">Test version: codes are not sent, enter any six digits</p></div>
+<div class="auth-f f"><label class="t p14 u5" for="c-c">Code</label><div class="fld fld-c"><input id="c-c" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="000000"></div><p class="err" hidden></p></div>
+<button class="btn btn-blue btn-block" type="submit">Confirm</button>
+</form>
+
+<form class="auth-p" id="p-reset" action="#" novalidate hidden>
+<button class="btn btn-44 btn-white btn-ic auth-back" type="button" data-go="signin" aria-label="Back">{{i:back}}</button>
+<div class="auth-hd"><h1 class="t auth-t">Reset the password</h1><p class="t p16 mu">Enter your email and we will send a link to set a new one</p></div>
+<div class="auth-f f"><label class="t p14 u5" for="r-m">Email</label><div class="fld"><input id="r-m" type="email" autocomplete="email" placeholder="name@example.com"></div><p class="err" hidden></p></div>
+<button class="btn btn-blue btn-block" type="submit">Send the link</button>
 </form>
 
 </div>
-</main>
+</section></main>
 <!--FTR-->
-<!--WIP-->
-<script src="assets/site.js" defer></script>
-<script src="assets/login.js" defer></script>
+<!--JS:login-->
 </body>
 </html>

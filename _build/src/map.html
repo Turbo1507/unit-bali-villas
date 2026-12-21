@@ -1,0 +1,25 @@
+<!--HEAD:Property on the map of Bali|All published Bali properties on one map|filters,catalog,map,vendor/maplibre-gl-->
+<body class="mapp">
+<!--HDR-->
+<main>
+<h1 class="sr" data-h1>Property in Bali</h1>
+<section class="mp-top" id="top"><div class="mp-in"><div class="fbar d-only" id="fbar">
+<div class="seg" role="group" aria-label="Deal"><button type="button" data-f="deal" data-v="all">All</button><button type="button" data-f="deal" data-v="buy">Buy</button><button type="button" data-f="deal" data-v="rent" data-ru="Снять">Rent</button></div>
+<div class="fb-i"><button class="sel" type="button" data-pop="pop-type"><span data-lbl="type">Property type</span>{{i:chev}}</button></div>
+<div class="fb-i"><button class="sel" type="button" data-pop="pop-area"><span data-lbl="area">Bali area</span>{{i:chev}}</button></div>
+<div class="fb-i"><button class="sel" type="button" data-pop="pop-price"><span data-lbl="price">Price</span>{{i:chev}}</button></div>
+<div class="fb-i fb-3"><button class="sel" type="button" data-pop="pop-beds"><span data-lbl="beds">Bedrooms</span>{{i:chev}}</button></div>
+<div class="fb-i fb-4"><button class="sel" type="button" data-pop="pop-own"><span data-lbl="own">Ownership</span>{{i:chev}}</button></div>
+<button class="fbtn" type="button" data-af>{{i:sliders}}<span>Filters</span><span class="badge" data-cnt hidden>0</span></button>
+</div><div class="m-ctl m-only"><button class="fbtn fbtn-44" type="button" data-af>{{i:sliders}}<span>Filters</span><span class="badge" data-cnt hidden>0</span></button><div class="fb-i"><button class="btn btn-44 btn-white btn-ic" type="button" data-pop="pop-sort" aria-label="Sort">{{i:sort}}</button></div><div class="view"><a class="chip" data-view="catalog" href="catalog.html">List</a><a class="chip on" data-view="map" href="map.html" aria-current="page">Map</a></div></div></div></section>
+<section class="mp-body" id="mapbody">
+<div class="mp-l"><div class="mp-bar"><h2 class="t h5" data-n aria-live="polite">57 properties</h2><div class="mp-tools d-only"><div class="fb-i"><button class="sel sel-44 cat-sort" type="button" data-pop="pop-sort"><span data-lbl="sort">Newest first</span>{{i:chev:ic16}}</button></div><div class="view"><a class="chip" data-view="catalog" href="catalog.html">List</a><a class="chip on" data-view="map" href="map.html" aria-current="page">Map</a></div></div></div><div class="mp-list" data-results="map"></div></div>
+<div class="mp-m"><div id="map" class="map" data-map="big"></div><div class="mpop" id="mpop" hidden></div><div class="zoom"><button type="button" id="zin" aria-label="Zoom in">{{i:plus}}</button><button type="button" id="zout" aria-label="Zoom out">{{i:minus}}</button></div></div>
+<button class="btn mlist m-only" id="mlist" type="button">{{i:list}}<span>Show the list</span></button>
+</section>
+</main>
+<!--PART:filters-->
+<script src="assets/vendor/maplibre-gl.js" defer></script>
+<!--JS:catalog,map-->
+</body>
+</html>

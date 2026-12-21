@@ -22,5 +22,4 @@
   .cat-n{--fs:20px;--lh:24px;letter-spacing:-.01em}
   .more{margin-top:24px}
   .more .btn{width:100%;height:44px;font-size:14px;line-height:18px}
-  .lcs .lc:nth-child(n+4){display:none}
 }

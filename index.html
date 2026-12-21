@@ -4,27 +4,33 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Property in Bali | UNIT. BALI VILLAS</title>
+<meta name="description" content="Villas, apartments and new builds in Bali from developers, prices in USD and IDR">
 <link rel="icon" href="data:,">
-<meta name="description" content="Villas, apartments, houses and land from Bali developers and agencies">
 <link rel="preload" href="assets/fonts/hn-roman.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/hn-bold.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css">
-<link rel="stylesheet" href="assets/home.css">
+<link rel="preload" href="assets/fonts/hn-medium.woff2" as="font" type="font/woff2" crossorigin>
+<script src="assets/boot.js?v=16"></script>
+<link rel="stylesheet" href="assets/site.css?v=16">
+<link rel="stylesheet" href="assets/ui.css?v=16">
+<link rel="stylesheet" href="assets/home.css?v=16">
+<link rel="stylesheet" href="assets/filters.css?v=16">
 </head>
 <body>
-<section class="hero">
-<span class="ph hero-bg"><img src="assets/img/47ab3c9481.jpg" alt="Living room of a Black Sands Oasis 1BD villa in Nuanu" fetchpriority="high"></span>
-<header class="hdr hdr-on-photo"><div class="hdr-in">
-<a class="logo" href="index.html" aria-label="UNIT. BALI VILLAS, home"><b>UNIT.</b> BALI VILLAS</a>
-<nav class="nav" aria-label="Main"><a href="catalog.html">Buy</a><a href="#wip">Rent</a><a href="catalog.html">New builds</a><a href="catalog.html">Villas</a><a href="catalog.html">Apartments</a><a href="catalog.html">Houses</a><a href="catalog.html">Land</a><a href="#wip">Services</a></nav>
+<main>
+<section class="hero" id="top">
+<span class="ph hero-bg" id="hero"><img class="on" src="assets/img/47ab3c9481.jpg" alt="" fetchpriority="high"><img data-src="assets/ph/ea6d85776a.webp" alt=""><img data-src="assets/ph/7b15228019.webp" alt=""></span>
+<header class="hdr hdr-on-photo" id="hdr"><div class="hdr-in">
+<a class="logo notranslate" translate="no" href="index.html" aria-label="UNIT. BALI VILLAS"><b>UNIT.</b> BALI VILLAS</a>
+<nav class="nav" aria-label="Main"><a href="catalog.html?deal=buy">Buy</a><a href="catalog.html?deal=rent">Rent</a><a href="projects.html">New builds</a><a href="catalog.html?type=villa">Villas</a><a href="catalog.html?type=apartment">Apartments</a><a href="catalog.html?type=house">Houses</a><a href="catalog.html?type=land">Land</a><a href="services.html">Services</a></nav>
 <div class="hdr-r">
-<a class="lang" href="#wip">EN<svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-chev"/></svg></a>
-<a class="btn btn-44 btn-ic" href="#wip" aria-label="Favourites"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-heart"/></svg></a>
+<div class="lang-w"><button class="lang" type="button" aria-expanded="false" aria-label="Language and currency"><span><span data-lang-name>EN</span>, <span data-cur-name>USD</span></span><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-chev"/></svg></button>
+<div class="lang-p" hidden><p class="t p14 mu">Language</p><div class="seg seg-44 seg-w"><button type="button" data-lang="en" aria-pressed="true">English</button><button type="button" data-lang="ru" aria-pressed="false">Русский</button></div><p class="t p14 mu">Currency</p><div class="seg seg-44 seg-w"><button type="button" data-cur="usd" aria-pressed="true">USD</button><button type="button" data-cur="idr" aria-pressed="false">IDR</button></div><p class="t p12 mu notranslate" data-fx></p></div></div>
+<a class="btn btn-44 btn-ic hdr-fav" href="favourites.html" aria-label="Favourites"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-heart"/></svg><span class="fav-n" data-fav-n hidden></span></a>
 <a class="btn btn-44 btn-ghost" href="login.html">Sign in</a>
-<a class="btn btn-44 btn-blue" href="login.html#seller">List a property</a>
+<a class="btn btn-44 btn-blue" href="add.html">List a property</a>
 </div>
-<button class="burger" type="button" data-wip aria-label="Menu"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-burger"/></svg></button>
+<button class="burger" type="button" aria-label="Menu"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-burger"/></svg></button>
 </div></header>
 <div class="container hero-in">
 <div class="hero-row">
@@ -33,120 +39,48 @@
 <p class="t lead">Villas, apartments, houses and land from Bali developers and agencies</p>
 </div>
 <div class="hero-cap">
-<p class="t p14">Black Sands Oasis, 1BD Villa, Nuanu</p>
+<p class="t p14" id="hero-c">Black Sands Oasis, living room of a villa</p>
 <span class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i></span>
 </div>
 </div>
 <form class="search" action="catalog.html">
-<button class="sel s-deal" type="button">Buy<svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-chev"/></svg></button>
-<button class="sel s-type" type="button">Property type<svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-chev"/></svg></button>
-<button class="sel s-area" type="button">Bali area<svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-chev"/></svg></button>
-<button class="sel s-price" type="button">Price, $<svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-chev"/></svg></button>
-<div class="sel s-bed" role="group" aria-label="Bedrooms"><span>Bedrooms</span><span class="bed-n"><button type="button">1</button><button type="button">2</button><button type="button">3</button><button type="button">4+</button></span></div>
-<button class="btn btn-blue s-go" type="submit">Show 57 properties</button>
+<div class="seg s-deal" role="group" aria-label="Deal"><button type="button" data-f="deal" data-v="buy" aria-pressed="true">Buy</button><button type="button" data-f="deal" data-v="rent" data-ru="Снять" aria-pressed="false">Rent</button></div>
+<div class="fb-i"><button class="sel" type="button" data-pop="pop-type"><span data-lbl="type">Property type</span><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-chev"/></svg></button></div>
+<div class="fb-i"><button class="sel" type="button" data-pop="pop-area"><span data-lbl="area">Bali area</span><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-chev"/></svg></button></div>
+<div class="fb-i s-price"><button class="sel" type="button" data-pop="pop-price"><span data-lbl="price">Price</span><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-chev"/></svg></button></div>
+<div class="fb-i s-bed"><button class="sel" type="button" data-pop="pop-beds"><span data-lbl="beds">Bedrooms</span><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-chev"/></svg></button></div>
+<button class="btn btn-blue s-go" type="submit" data-show>Show 57 properties</button>
 </form>
 </div>
 </section>
-
-<main>
-<section class="sec sec-st">
+<section class="sec sec-st" id="new">
 <div class="container">
 <div class="sec-head">
 <h2 class="t h2">New in the catalog</h2>
 <p class="t lead">Villas and apartments from Bali developers, prices in USD and IDR</p>
 </div>
-<div class="lcs">
-<article class="lc">
-<a class="lc-gal" href="#wip" aria-label="Penthouse #P2">
-<span class="ph lc-main"><img src="assets/img/98b2a82923.jpg" alt="" loading="lazy"></span>
-<span class="ph lc-th"><img src="assets/img/5ca55f582f.jpg" alt="" loading="lazy"></span>
-<span class="ph lc-th"><img src="assets/img/b5e708d673.jpg" alt="" loading="lazy"></span>
-<span class="tag lc-st">For sale</span>
-<span class="tag tag-plain lc-n">1 / 9</span>
-</a>
-<div class="lc-info">
-<a class="t p14 u5 mu lc-proj" href="#wip">Black Sands Oasis</a>
-<div class="lc-tr"><h3 class="t lc-title"><a href="#wip">Penthouse #P2</a></h3><span class="lc-loc lc-loc-m"><svg class="ic ic16" aria-hidden="true"><use href="assets/icons.svg#i-pin"/></svg><span class="t p14">Nuanu, Bali</span></span></div>
-<ul class="facts lc-facts"><li class="fact"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-bed"/></svg><span>1 bedroom</span></li><li class="fact"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-bath"/></svg><span>1 bathroom</span></li><li class="fact"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-area"/></svg><span>31.2 m²</span></li></ul>
-<p class="lc-loc lc-loc-d"><svg class="ic ic16" aria-hidden="true"><use href="assets/icons.svg#i-pin"/></svg><span class="t p16">Nuanu, Bali</span></p>
-<p class="t p16 lc-desc" data-clamp="3">Four penthouses look towards the ocean, four towards the volcano. The bathroom has a bathtub beneath a skylight. Penthouses crown the reception building, right beside Stella Solaris. The shared pool, hammam and restaurant are around the reception, a few steps away. A village of 111 residences by <b class="u5">UNIT.</b> in the Desert Modernism style: 83 villas with private pools, 20 studios and 8 penthouses, three minutes from the ocean.</p>
-<ul class="tags lc-tags"><li class="tag">Leasehold</li><li class="tag">Under construction</li><li class="tag">Furnished</li></ul>
-<a class="dev-chip lc-dev" href="#wip"><span class="ava">U.</span><span><b class="u5">UNIT.</b>DEVELOPER</span><svg class="ic ic16" aria-hidden="true"><use href="assets/icons.svg#i-chevR"/></svg></a>
-</div>
-<div class="lc-side">
-<p class="lc-pr"><span class="t lc-price">$125,000</span><span class="t p16 mu lc-idr">Rp 2.3 billion</span></p>
-<p class="t p14 mu lc-pm">$4,006 per m²</p>
-<div class="lc-btns"><a class="btn btn-44 btn-blue" href="#wip">Contact developer</a><a class="btn btn-44 btn-white btn-ic" href="#wip" aria-label="Save to favourites"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-heart"/></svg></a></div>
-</div>
-</article>
-<article class="lc">
-<a class="lc-gal" href="#wip" aria-label="1BD Sky Villa #25">
-<span class="ph lc-main"><img src="assets/img/a7eb65d90c.jpg" alt="" loading="lazy"></span>
-<span class="ph lc-th"><img src="assets/img/23e87e1c3f.jpg" alt="" loading="lazy"></span>
-<span class="ph lc-th"><img src="assets/img/fb26ef0bce.jpg" alt="" loading="lazy"></span>
-<span class="tag lc-st">For sale</span>
-<span class="tag tag-plain lc-n">1 / 6</span>
-</a>
-<div class="lc-info">
-<a class="t p14 u5 mu lc-proj" href="#wip">Black Sands Oasis</a>
-<div class="lc-tr"><h3 class="t lc-title"><a href="#wip">1BD Sky Villa #25</a></h3><span class="lc-loc lc-loc-m"><svg class="ic ic16" aria-hidden="true"><use href="assets/icons.svg#i-pin"/></svg><span class="t p14">Nuanu, Bali</span></span></div>
-<ul class="facts lc-facts"><li class="fact"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-bed"/></svg><span>1 bedroom</span></li><li class="fact"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-bath"/></svg><span>1 bathroom</span></li><li class="fact"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-area"/></svg><span>83.3 m²</span></li></ul>
-<p class="lc-loc lc-loc-d"><svg class="ic ic16" aria-hidden="true"><use href="assets/icons.svg#i-pin"/></svg><span class="t p16">Nuanu, Bali</span></p>
-<p class="t p16 lc-desc" data-clamp="3">The bedroom and its bathroom take the upper level, apart from the living space. The upstairs bathroom has a freestanding bathtub. Downstairs, the living and dining room opens onto the private pool. A desk in the bedroom suits longer stays that mix work and rest. A village of 111 residences by <b class="u5">UNIT.</b> in the Desert Modernism style: 83 villas with private pools, 20 studios and 8 penthouses, three minutes from the ocean.</p>
-<ul class="tags lc-tags"><li class="tag">Private pool</li><li class="tag">Leasehold</li><li class="tag">Under construction</li><li class="tag">Furnished</li></ul>
-<a class="dev-chip lc-dev" href="#wip"><span class="ava">U.</span><span><b class="u5">UNIT.</b>DEVELOPER</span><svg class="ic ic16" aria-hidden="true"><use href="assets/icons.svg#i-chevR"/></svg></a>
-</div>
-<div class="lc-side">
-<p class="lc-pr"><span class="t lc-price">$206,700</span><span class="t p16 mu lc-idr">Rp 3.81 billion</span></p>
-<p class="t p14 mu lc-pm">$2,481 per m²</p>
-<div class="lc-btns"><a class="btn btn-44 btn-blue" href="#wip">Contact developer</a><a class="btn btn-44 btn-white btn-ic" href="#wip" aria-label="Save to favourites"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-heart"/></svg></a></div>
-</div>
-</article>
-<article class="lc">
-<a class="lc-gal" href="#wip" aria-label="Penthouse #P6">
-<span class="ph lc-main"><img src="assets/img/05306989a8.jpg" alt="" loading="lazy"></span>
-<span class="ph lc-th"><img src="assets/img/4151057940.jpg" alt="" loading="lazy"></span>
-<span class="ph lc-th"><img src="assets/img/7cd884695d.jpg" alt="" loading="lazy"></span>
-<span class="tag tag-dark lc-st">Reserved</span>
-<span class="tag tag-plain lc-n">1 / 9</span>
-</a>
-<div class="lc-info">
-<a class="t p14 u5 mu lc-proj" href="#wip">Black Sands Oasis</a>
-<div class="lc-tr"><h3 class="t lc-title"><a href="#wip">Penthouse #P6</a></h3><span class="lc-loc lc-loc-m"><svg class="ic ic16" aria-hidden="true"><use href="assets/icons.svg#i-pin"/></svg><span class="t p14">Nuanu, Bali</span></span></div>
-<ul class="facts lc-facts"><li class="fact"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-bed"/></svg><span>1 bedroom</span></li><li class="fact"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-bath"/></svg><span>1 bathroom</span></li><li class="fact"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-area"/></svg><span>31.2 m²</span></li></ul>
-<p class="lc-loc lc-loc-d"><svg class="ic ic16" aria-hidden="true"><use href="assets/icons.svg#i-pin"/></svg><span class="t p16">Nuanu, Bali</span></p>
-<p class="t p16 lc-desc" data-clamp="3">Four penthouses look towards the ocean, four towards the volcano. The bathroom has a bathtub beneath a skylight. Penthouses crown the reception building, right beside Stella Solaris. The shared pool, hammam and restaurant are around the reception, a few steps away. A village of 111 residences by <b class="u5">UNIT.</b> in the Desert Modernism style: 83 villas with private pools, 20 studios and 8 penthouses, three minutes from the ocean.</p>
-<ul class="tags lc-tags"><li class="tag">Leasehold</li><li class="tag">Under construction</li><li class="tag">Furnished</li></ul>
-<a class="dev-chip lc-dev" href="#wip"><span class="ava">U.</span><span><b class="u5">UNIT.</b>DEVELOPER</span><svg class="ic ic16" aria-hidden="true"><use href="assets/icons.svg#i-chevR"/></svg></a>
-</div>
-<div class="lc-side">
-<p class="lc-pr"><span class="t lc-price">$125,000</span><span class="t p16 mu lc-idr">Rp 2.3 billion</span></p>
-<p class="t p14 mu lc-pm">$4,006 per m²</p>
-<div class="lc-btns"><a class="btn btn-44 btn-blue" href="#wip">Contact developer</a><a class="btn btn-44 btn-white btn-ic" href="#wip" aria-label="Save to favourites"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-heart"/></svg></a></div>
-</div>
-</article>
-</div>
-<div class="more"><a class="btn btn-white" href="catalog.html">Show all 57 properties</a></div>
+<div class="lcs" data-list="new:3"></div>
+<div class="more"><a class="btn btn-white" href="catalog.html?deal=buy" data-all>Show all 57 properties</a></div>
 </div>
 </section>
 
-<section class="sec">
+<section class="sec" id="popular">
 <div class="container">
 <div class="sec-head">
 <h2 class="t h2">Popular searches</h2>
 <p class="t lead">Start with the type of property you need</p>
 </div>
 <div class="pop">
-<a class="pop-t pop-big" href="catalog.html"><span class="ph"><img src="assets/img/a7eb65d90c.jpg" alt="" loading="lazy"></span><span class="pop-tx"><span class="t h3">New builds in Bali</span><span class="t p16 pop-sub">Residences under construction from Bali developers</span></span><span class="pop-go"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-arrow"/></svg></span></a>
-<a class="pop-t" href="catalog.html"><span class="ph"><img src="assets/img/67f3a1f18e.jpg" alt="" loading="lazy"></span><span class="pop-tx"><span class="t h4">Villas with private pool</span></span><span class="pop-go"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-arrow"/></svg></span></a>
-<a class="pop-t" href="catalog.html"><span class="ph"><img src="assets/img/5ca55f582f.jpg" alt="" loading="lazy"></span><span class="pop-tx"><span class="t h4">Penthouses</span></span><span class="pop-go"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-arrow"/></svg></span></a>
-<a class="pop-t" href="catalog.html"><span class="ph"><img src="assets/img/05306989a8.jpg" alt="" loading="lazy"></span><span class="pop-tx"><span class="t h4">Apartments</span></span><span class="pop-go"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-arrow"/></svg></span></a>
-<a class="pop-t" href="catalog.html"><span class="ph"><img src="assets/img/6b159b6ee6.jpg" alt="" loading="lazy"></span><span class="pop-tx"><span class="t h4">Up to $150,000</span></span><span class="pop-go"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-arrow"/></svg></span></a>
+<a class="pop-t pop-big" href="projects.html"><span class="ph"><img src="assets/img/a7eb65d90c.jpg" alt="" loading="lazy"></span><span class="pop-tx"><span class="t h3">New builds in Bali</span><span class="t p16 pop-sub">Residences under construction from Bali developers</span></span><span class="pop-go"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-arrow"/></svg></span></a>
+<a class="pop-t" href="catalog.html?am=pool"><span class="ph"><img src="assets/img/67f3a1f18e.jpg" alt="" loading="lazy"></span><span class="pop-tx"><span class="t h4">Villas with private pool</span></span><span class="pop-go"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-arrow"/></svg></span></a>
+<a class="pop-t" href="catalog.html?type=penthouse"><span class="ph"><img src="assets/img/5ca55f582f.jpg" alt="" loading="lazy"></span><span class="pop-tx"><span class="t h4">Penthouses</span></span><span class="pop-go"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-arrow"/></svg></span></a>
+<a class="pop-t" href="catalog.html?type=apartment"><span class="ph"><img src="assets/img/05306989a8.jpg" alt="" loading="lazy"></span><span class="pop-tx"><span class="t h4">Apartments</span></span><span class="pop-go"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-arrow"/></svg></span></a>
+<a class="pop-t" href="catalog.html?max=150000"><span class="ph"><img src="assets/img/6b159b6ee6.jpg" alt="" loading="lazy"></span><span class="pop-tx"><span class="t h4">Up to $150,000</span></span><span class="pop-go"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-arrow"/></svg></span></a>
 </div>
 </div>
 </section>
 
-<section class="cta">
+<section class="cta" id="cta">
 <div class="container cta-grid">
 <div class="blue cta-list">
 <i class="blob" style="left:-22%;top:-60%;width:70%;aspect-ratio:1;background:rgba(42,140,245,.75)"></i>
@@ -157,33 +91,85 @@
 <i class="grain"></i>
 <h2 class="t h3">List a property</h2>
 <p class="t p16 cta-p">Create an account and add your property. After a short review, it goes live in the catalog</p>
-<a class="btn btn-plain cta-b" href="login.html#seller">Add a listing</a>
+<a class="btn btn-plain cta-b" href="add.html">Add a listing</a>
 </div>
 <div class="cta-map">
 <span class="ph"><img src="assets/img/28e05ab2f9.png" alt="" loading="lazy"></span>
 <div class="cta-card">
 <h2 class="t h3">Search on the map</h2>
 <p class="t p16 cta-p">All published Bali properties on one map: villas, houses, apartments and land</p>
-<a class="btn btn-blue cta-b" href="#wip">Open map</a>
+<a class="btn btn-blue cta-b" href="map.html">Open map</a>
 </div>
 </div>
 </div>
 </section>
 </main>
-<footer class="ftr"><div class="container">
+<footer class="ftr" id="footer"><div class="container">
 <div class="ftr-grid">
-<a class="logo" href="index.html"><b>UNIT.</b> BALI VILLAS</a>
-<nav class="ftr-col"><a class="t" href="catalog.html">Buy</a><a class="t" href="#wip">Rent</a><a class="t" href="catalog.html">New builds</a><a class="t" href="#wip">Services</a></nav>
-<nav class="ftr-col"><a class="t" href="catalog.html">Villas</a><a class="t" href="catalog.html">Apartments</a><a class="t" href="catalog.html">Houses</a><a class="t" href="catalog.html">Land</a></nav>
-<nav class="ftr-col"><a class="t" href="login.html#seller">List a property</a><a class="t" href="login.html">Sign in</a><a class="t" href="#wip">Contacts</a></nav>
+<a class="logo notranslate" translate="no" href="index.html" aria-label="UNIT. BALI VILLAS"><b>UNIT.</b> BALI VILLAS</a>
+<nav class="ftr-col"><a class="t" href="catalog.html?deal=buy">Buy</a><a class="t" href="catalog.html?deal=rent">Rent</a><a class="t" href="projects.html">New builds</a><a class="t" href="services.html">Services</a></nav>
+<nav class="ftr-col"><a class="t" href="catalog.html?type=villa">Villas</a><a class="t" href="catalog.html?type=apartment">Apartments</a><a class="t" href="catalog.html?type=house">Houses</a><a class="t" href="catalog.html?type=land">Land</a></nav>
+<nav class="ftr-col"><a class="t" href="add.html">List a property</a><a class="t" href="account.html">My account</a><button class="t" type="button" data-contact="">Contacts</button><button class="t" type="button" data-feedback>Leave your feedback</button></nav>
 </div>
-<p class="t p14 ftr-copy">© 2026 <b class="u5">UNIT.</b> BALI VILLAS</p>
+<p class="t p14 ftr-copy notranslate" translate="no">© 2026 <b class="u5">UNIT.</b> BALI VILLAS</p>
 </div></footer>
-<div class="wip" id="wip" role="dialog" aria-modal="true" aria-labelledby="wip-t" hidden><div class="wip-card">
-<h2 class="t wip-t" id="wip-t">Work In Progress</h2>
-<p class="t p16 mu">This page is not ready yet</p>
-<button class="btn btn-44 btn-white" type="button" data-close>Close</button>
-</div></div>
-<script src="assets/site.js" defer></script>
+<div class="pop-f" id="pop-type" hidden><p class="t p16 u5">Property type</p><div class="chips"><button class="chip" type="button" data-f="type" data-v="villa">Villa</button><button class="chip" type="button" data-f="type" data-v="apartment">Apartment</button><button class="chip" type="button" data-f="type" data-v="house">House</button><button class="chip" type="button" data-f="type" data-v="land">Land</button><button class="chip" type="button" data-f="type" data-v="commercial">Commercial</button></div><div class="pf-foot"><button class="btn btn-44 btn-white" type="button" data-clr="type">Clear</button><button class="btn btn-44 btn-blue" type="button" data-shut data-show>Show properties</button></div></div>
+<div class="pop-f" id="pop-beds" hidden><p class="t p16 u5">Bedrooms</p><div class="chips"><button class="chip" type="button" data-f="beds" data-v="0">Studio</button><button class="chip" type="button" data-f="beds" data-v="1">1</button><button class="chip" type="button" data-f="beds" data-v="2">2</button><button class="chip" type="button" data-f="beds" data-v="3">3</button><button class="chip" type="button" data-f="beds" data-v="4">4+</button></div><div class="pf-foot"><button class="btn btn-44 btn-white" type="button" data-clr="beds">Clear</button><button class="btn btn-44 btn-blue" type="button" data-shut data-show>Show properties</button></div></div>
+<div class="pop-f" id="pop-own" hidden><p class="t p16 u5">Ownership</p><div class="chips"><button class="chip" type="button" data-f="own" data-v="leasehold">Leasehold</button><button class="chip" type="button" data-f="own" data-v="freehold">Freehold</button></div><p class="t p14 mu pf-hint">Leasehold is a long-term lease, freehold is full ownership of the land</p><div class="pf-foot"><button class="btn btn-44 btn-white" type="button" data-clr="own">Clear</button><button class="btn btn-44 btn-blue" type="button" data-shut data-show>Show properties</button></div></div>
+<div class="pop-f" id="pop-price" hidden>
+<p class="t p16 u5">Price</p>
+<div class="seg seg-44" role="group" aria-label="Currency"><button type="button" data-cur="usd" data-cs>USD</button><button type="button" data-cur="idr" data-cs>IDR</button></div>
+<div class="pf-range"><label class="fld"><input type="text" inputmode="numeric" placeholder="From" aria-label="Price from" data-price="min"></label><label class="fld"><input type="text" inputmode="numeric" placeholder="To" aria-label="Price to" data-price="max"></label></div>
+<div class="chips" data-pchips></div>
+<div class="pf-foot"><button class="btn btn-44 btn-white" type="button" data-clr="price">Clear</button><button class="btn btn-44 btn-blue" type="button" data-shut data-show>Show properties</button></div>
+</div>
+<div class="pop-f" id="pop-area" hidden>
+<p class="t p16 u5">Bali area</p>
+<label class="fld"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-search"/></svg><input type="search" placeholder="Search area" aria-label="Search area" data-area-q></label>
+<div class="pa-list"><label class="chk"><input type="checkbox" data-f="area" data-v="nuanu"><span>Nuanu</span></label>
+<label class="chk"><input type="checkbox" data-f="area" data-v="tabanan"><span>Tabanan</span></label>
+<label class="chk"><input type="checkbox" data-f="area" data-v="canggu"><span>Canggu</span></label>
+<label class="chk"><input type="checkbox" data-f="area" data-v="uluwatu"><span>Uluwatu</span></label>
+<label class="chk"><input type="checkbox" data-f="area" data-v="ubud"><span>Ubud</span></label>
+<label class="chk"><input type="checkbox" data-f="area" data-v="seminyak"><span>Seminyak</span></label>
+<label class="chk"><input type="checkbox" data-f="area" data-v="sanur"><span>Sanur</span></label>
+<label class="chk"><input type="checkbox" data-f="area" data-v="jimbaran"><span>Jimbaran</span></label>
+<label class="chk"><input type="checkbox" data-f="area" data-v="kuta"><span>Kuta</span></label>
+<label class="chk"><input type="checkbox" data-f="area" data-v="nusadua"><span>Nusa Dua</span></label></div>
+<div class="pf-foot"><button class="btn btn-44 btn-white" type="button" data-clr="area">Clear</button><button class="btn btn-44 btn-blue" type="button" data-shut data-show>Show properties</button></div>
+</div>
+<div class="pop-f pop-s" id="pop-sort" hidden><button type="button" data-f="sort" data-v="new">Newest first</button><button type="button" data-f="sort" data-v="cheap">Cheapest first</button><button type="button" data-f="sort" data-v="dear">Most expensive first</button><button type="button" data-f="sort" data-v="big">Largest first</button></div>
+
+<div class="af-wrap" id="all-filters" role="dialog" aria-modal="true" aria-labelledby="af-t" hidden>
+<div class="af">
+<div class="af-head"><h2 class="t af-t" id="af-t">All filters</h2><h2 class="t af-tm">Filters</h2><button class="btn btn-44 btn-white btn-ic af-x" type="button" data-shut aria-label="Close"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-close"/></svg></button></div>
+<div class="af-body">
+<div class="af-col">
+<div class="af-g"><p class="t lbl">Deal</p><div class="seg" role="group" aria-label="Deal"><button type="button" data-f="deal" data-v="all">All</button><button type="button" data-f="deal" data-v="buy">Buy</button><button type="button" data-f="deal" data-v="rent" data-ru="Снять">Rent</button></div></div>
+<div class="af-g"><p class="t lbl">Property type</p><div class="chips"><button class="chip" type="button" data-f="type" data-v="villa">Villa</button><button class="chip" type="button" data-f="type" data-v="apartment">Apartment</button><button class="chip" type="button" data-f="type" data-v="house">House</button><button class="chip" type="button" data-f="type" data-v="land">Land</button><button class="chip" type="button" data-f="type" data-v="commercial">Commercial</button></div></div>
+<div class="af-g af-m"><p class="t lbl">Bali area</p><div class="chips"><button class="chip" type="button" data-f="area" data-v="nuanu">Nuanu</button><button class="chip" type="button" data-f="area" data-v="tabanan">Tabanan</button><button class="chip" type="button" data-f="area" data-v="canggu">Canggu</button><button class="chip" type="button" data-f="area" data-v="uluwatu">Uluwatu</button><button class="chip" type="button" data-f="area" data-v="ubud">Ubud</button><button class="chip" type="button" data-f="area" data-v="seminyak">Seminyak</button><button class="chip" type="button" data-f="area" data-v="sanur">Sanur</button><button class="chip" type="button" data-f="area" data-v="jimbaran">Jimbaran</button><button class="chip" type="button" data-f="area" data-v="kuta">Kuta</button><button class="chip" type="button" data-f="area" data-v="nusadua">Nusa Dua</button></div></div>
+<div class="af-g"><p class="t lbl">Price</p>
+<div class="pf-range"><label class="fld"><input type="text" inputmode="numeric" placeholder="From" aria-label="Price from" data-price="min"></label><label class="fld"><input type="text" inputmode="numeric" placeholder="To" aria-label="Price to" data-price="max"></label></div>
+<div class="chips" data-pchips></div></div>
+<div class="af-g"><p class="t lbl">Area, m²</p><div class="pf-range"><label class="fld"><input type="text" inputmode="numeric" placeholder="From" aria-label="Area from" data-size="amin"></label><label class="fld"><input type="text" inputmode="numeric" placeholder="To" aria-label="Area to" data-size="amax"></label></div></div>
+</div>
+<div class="af-col">
+<div class="af-g"><p class="t lbl">Bedrooms</p><div class="chips"><button class="chip" type="button" data-f="beds" data-v="">Any</button><button class="chip" type="button" data-f="beds" data-v="0">Studio</button><button class="chip" type="button" data-f="beds" data-v="1">1</button><button class="chip" type="button" data-f="beds" data-v="2">2</button><button class="chip" type="button" data-f="beds" data-v="3">3</button><button class="chip" type="button" data-f="beds" data-v="4">4+</button></div></div>
+<div class="af-g"><p class="t lbl">Ownership</p><div class="chips"><button class="chip" type="button" data-f="own" data-v="leasehold">Leasehold</button><button class="chip" type="button" data-f="own" data-v="freehold">Freehold</button></div></div>
+<div class="af-g"><p class="t lbl">Status</p><div class="chips"><button class="chip" type="button" data-f="status" data-v="ready">Ready</button><button class="chip" type="button" data-f="status" data-v="building">Under construction</button></div></div>
+<div class="af-g"><p class="t lbl">Amenities</p><div class="chips"><button class="chip" type="button" data-f="am" data-v="pool">Private pool</button><button class="chip" type="button" data-f="am" data-v="ocean">Ocean view</button><button class="chip" type="button" data-f="am" data-v="furnished">Furnished</button><button class="chip" type="button" data-f="am" data-v="parking">Parking</button></div></div>
+<div class="af-g"><p class="t lbl">Project</p><div class="chips"><button class="chip" type="button" data-f="proj" data-v="bso">Black Sands Oasis</button></div></div>
+</div>
+</div>
+<div class="af-foot"><button class="btn btn-white" type="button" data-reset>Clear all</button><button class="btn btn-blue" type="button" data-shut data-show>Show properties</button></div>
+</div>
+</div>
+
+<script src="assets/data.js?v=16" defer></script>
+<script src="assets/dict.js?v=16" defer></script>
+<script src="assets/ru.js?v=16" defer></script>
+<script src="assets/app.js?v=16" defer></script>
+<script src="assets/catalog.js?v=16" defer></script>
+<script src="assets/home.js?v=16" defer></script>
 </body>
 </html>

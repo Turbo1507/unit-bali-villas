@@ -4,27 +4,31 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Sign in | UNIT. BALI VILLAS</title>
-<link rel="icon" href="data:,">
 <meta name="description" content="Sign in or create an account to save villas and message developers directly">
+<link rel="icon" href="data:,">
 <link rel="preload" href="assets/fonts/hn-roman.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/hn-medium.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css">
-<link rel="stylesheet" href="assets/login.css">
+<script src="assets/boot.js?v=16"></script>
+<link rel="stylesheet" href="assets/site.css?v=16">
+<link rel="stylesheet" href="assets/ui.css?v=16">
+<link rel="stylesheet" href="assets/login.css?v=16">
 </head>
 <body>
-<header class="hdr"><div class="hdr-in">
-<a class="logo" href="index.html" aria-label="UNIT. BALI VILLAS, home"><b>UNIT.</b> BALI VILLAS</a>
-<nav class="nav" aria-label="Main"><a href="catalog.html">Buy</a><a href="#wip">Rent</a><a href="catalog.html">New builds</a><a href="catalog.html">Villas</a><a href="catalog.html">Apartments</a><a href="catalog.html">Houses</a><a href="catalog.html">Land</a><a href="#wip">Services</a></nav>
+<header class="hdr" id="hdr"><div class="hdr-in">
+<a class="logo notranslate" translate="no" href="index.html" aria-label="UNIT. BALI VILLAS"><b>UNIT.</b> BALI VILLAS</a>
+<nav class="nav" aria-label="Main"><a href="catalog.html?deal=buy">Buy</a><a href="catalog.html?deal=rent">Rent</a><a href="projects.html">New builds</a><a href="catalog.html?type=villa">Villas</a><a href="catalog.html?type=apartment">Apartments</a><a href="catalog.html?type=house">Houses</a><a href="catalog.html?type=land">Land</a><a href="services.html">Services</a></nav>
 <div class="hdr-r">
-<a class="lang" href="#wip">EN<svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-chev"/></svg></a>
-<a class="btn btn-44 btn-ic" href="#wip" aria-label="Favourites"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-heart"/></svg></a>
+<div class="lang-w"><button class="lang" type="button" aria-expanded="false" aria-label="Language and currency"><span><span data-lang-name>EN</span>, <span data-cur-name>USD</span></span><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-chev"/></svg></button>
+<div class="lang-p" hidden><p class="t p14 mu">Language</p><div class="seg seg-44 seg-w"><button type="button" data-lang="en" aria-pressed="true">English</button><button type="button" data-lang="ru" aria-pressed="false">Русский</button></div><p class="t p14 mu">Currency</p><div class="seg seg-44 seg-w"><button type="button" data-cur="usd" aria-pressed="true">USD</button><button type="button" data-cur="idr" aria-pressed="false">IDR</button></div><p class="t p12 mu notranslate" data-fx></p></div></div>
+<a class="btn btn-44 btn-ic hdr-fav" href="favourites.html" aria-label="Favourites"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-heart"/></svg><span class="fav-n" data-fav-n hidden></span></a>
 <a class="btn btn-44 btn-ghost" href="login.html">Sign in</a>
-<a class="btn btn-44 btn-blue" href="login.html#seller">List a property</a>
+<a class="btn btn-44 btn-blue" href="add.html">List a property</a>
 </div>
-<button class="burger" type="button" data-wip aria-label="Menu"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-burger"/></svg></button>
+<button class="burger" type="button" aria-label="Menu"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-burger"/></svg></button>
 </div></header>
-<main class="auth">
+<main class="auth"><section id="top">
 <div class="auth-card">
 
 <form class="auth-p" id="p-signin" action="#" novalidate>
@@ -32,23 +36,23 @@
 <h1 class="t auth-t">Sign in or create an&nbsp;account</h1>
 <p class="t p16 mu">Save villas and message developers directly</p>
 </div>
-<div class="auth-f">
+<div class="auth-f f">
 <label class="t p14 u5" for="in-id">Email or ID</label>
-<div class="fld"><input id="in-id" type="text" autocomplete="username" placeholder="name@example.com"></div>
+<div class="fld"><input id="in-id" type="text" autocomplete="username" placeholder="name@example.com"></div><p class="err" hidden></p>
 </div>
 <div class="auth-main">
-<button class="btn btn-blue btn-block" type="submit" data-go="buyer">Continue</button>
-<a class="t p14 u5 auth-a auth-test" href="#wip">Sign in to the test account</a>
+<button class="btn btn-blue btn-block" type="submit">Continue</button>
+<div class="auth-2"><a class="t p14 u5 auth-a" href="#reset" data-go="reset">Forgot your password?</a><a class="t p14 u5 auth-a" href="account.html" data-test>Test account</a></div>
 </div>
 <p class="t p14 mu auth-or">or</p>
 <div class="auth-alt">
-<button class="btn btn-white btn-block" type="button" data-wip>Sign in with phone number</button>
-<button class="btn btn-white btn-block" type="button" data-wip>Continue with Google</button>
-<button class="btn btn-white btn-block" type="button" data-wip>Continue with WhatsApp</button>
+<button class="btn btn-white btn-block" type="button" data-go="buyer">Continue with phone number</button>
+<button class="btn btn-white btn-block" type="button" data-soon>Continue with Google</button>
+<button class="btn btn-white btn-block" type="button" data-soon>Continue with WhatsApp</button>
 </div>
 <div class="auth-ft">
 <p class="t p12 mu">By continuing, you accept the Terms of Use and Privacy Policy</p>
-<p class="t p14 mu">Need help? <a class="u5 auth-a" href="#wip">Contact support</a></p>
+<p class="t p14 mu">Need help? <button class="u5 auth-a" type="button" data-feedback>Contact support</button></p>
 </div>
 </form>
 
@@ -58,21 +62,21 @@
 <h1 class="t auth-t">Create an account</h1>
 <p class="t p16 mu">Your phone number is your login</p>
 </div>
-<div class="auth-f">
+<div class="auth-f f">
 <p class="t p14 u5">I am</p>
 <div class="seg" role="group" aria-label="I am"><button type="button" aria-pressed="true">Buyer</button><button type="button" aria-pressed="false" data-go="seller">Seller</button></div>
 </div>
-<div class="auth-f">
+<div class="auth-f f">
 <label class="t p14 u5" for="b-ph">Phone number</label>
-<div class="fld fld-ph"><button class="ph-cc" type="button" data-wip>+62<svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-chev"/></svg></button><input id="b-ph" type="tel" autocomplete="tel-national" placeholder="812 3456 7890"></div>
+<div class="fld fld-ph"><span class="ph-cc">+62</span><input id="b-ph" type="tel" autocomplete="tel-national" placeholder="812 3456 7890"></div><p class="err" hidden></p>
 <p class="t p14 mu auth-hint">We will send a code to WhatsApp or SMS</p>
 </div>
 <div class="auth-chk">
 <label class="chk chk-sm"><input type="checkbox"><span>Send me news about new projects and price drops</span></label>
-<label class="chk chk-sm"><input type="checkbox" data-accept><span>I accept the <a class="u5" href="#wip">Terms of Use</a>, <a class="u5" href="#wip">Privacy Policy</a> and personal data processing</span></label>
+<label class="chk chk-sm"><input type="checkbox" data-accept><span>I accept the <b class="u5">Terms of Use</b>, <b class="u5">Privacy Policy</b> and personal data processing</span></label>
 </div>
 <button class="btn btn-blue btn-block btn-dis" type="submit" data-submit>Create account</button>
-<div class="auth-ft"><p class="t p14 mu">Need help? <a class="u5 auth-a" href="#wip">Contact support</a></p></div>
+<div class="auth-ft"><p class="t p14 mu">Need help? <button class="u5 auth-a" type="button" data-feedback>Contact support</button></p></div>
 </form>
 
 <form class="auth-p" id="p-seller" action="#" novalidate hidden>
@@ -81,52 +85,64 @@
 <h1 class="t auth-t">Create an account</h1>
 <p class="t p16 mu">List villas and projects as a developer or agency</p>
 </div>
-<div class="auth-f">
+<div class="auth-f f">
 <p class="t p14 u5">I am</p>
 <div class="seg" role="group" aria-label="I am"><button type="button" aria-pressed="false" data-go="buyer">Buyer</button><button type="button" aria-pressed="true">Seller</button></div>
 </div>
-<div class="auth-f">
+<div class="auth-f f">
 <label class="t p14 u5" for="s-co">Company name</label>
-<div class="fld"><input id="s-co" type="text" autocomplete="organization" placeholder="As in your registration"></div>
+<div class="fld"><input id="s-co" type="text" autocomplete="organization" placeholder="As in your registration"></div><p class="err" hidden></p>
 </div>
-<div class="auth-f">
+<div class="auth-f f">
 <label class="t p14 u5" for="s-nib">Registration number (NIB)</label>
-<div class="fld"><input id="s-nib" type="text" inputmode="numeric" placeholder="13 digits"></div>
+<div class="fld"><input id="s-nib" type="text" inputmode="numeric" placeholder="13 digits"></div><p class="err" hidden></p>
 </div>
-<div class="auth-f">
+<div class="auth-f f">
 <label class="t p14" for="s-web"><b class="u5">Website</b><span class="mu auth-opt">optional</span></label>
 <div class="fld"><input id="s-web" type="url" autocomplete="url" placeholder="example.com"></div>
 </div>
-<div class="auth-f">
+<div class="auth-f f">
 <label class="t p14 u5" for="s-ph">Phone number</label>
-<div class="fld fld-ph"><button class="ph-cc" type="button" data-wip>+62<svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-chev"/></svg></button><input id="s-ph" type="tel" autocomplete="tel-national" placeholder="812 3456 7890"></div>
+<div class="fld fld-ph"><span class="ph-cc">+62</span><input id="s-ph" type="tel" autocomplete="tel-national" placeholder="812 3456 7890"></div><p class="err" hidden></p>
 <p class="t p14 mu auth-hint">We will send a code to WhatsApp or SMS</p>
 </div>
 <div class="auth-chk">
-<label class="chk chk-sm"><input type="checkbox" checked><span>Send me news about new projects and price drops</span></label>
-<label class="chk chk-sm"><input type="checkbox" data-accept checked><span>I accept the <a class="u5" href="#wip">Terms of Use</a>, <a class="u5" href="#wip">Privacy Policy</a> and personal data processing</span></label>
+<label class="chk chk-sm"><input type="checkbox" ><span>Send me news about new projects and price drops</span></label>
+<label class="chk chk-sm"><input type="checkbox" data-accept ><span>I accept the <b class="u5">Terms of Use</b>, <b class="u5">Privacy Policy</b> and personal data processing</span></label>
 </div>
-<button class="btn btn-blue btn-block" type="submit" data-submit>Create account</button>
-<div class="auth-ft"><p class="t p14 mu">Need help? <a class="u5 auth-a" href="#wip">Contact support</a></p></div>
+<button class="btn btn-blue btn-block btn-dis" type="submit" data-submit>Create account</button>
+<div class="auth-ft"><p class="t p14 mu">Need help? <button class="u5 auth-a" type="button" data-feedback>Contact support</button></p></div>
+</form>
+
+<form class="auth-p" id="p-code" action="#" novalidate hidden>
+<button class="btn btn-44 btn-white btn-ic auth-back" type="button" data-go="signin" aria-label="Back"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-back"/></svg></button>
+<div class="auth-hd"><h1 class="t auth-t">Enter the code</h1><p class="t p16 mu">Test version: codes are not sent, enter any six digits</p></div>
+<div class="auth-f f"><label class="t p14 u5" for="c-c">Code</label><div class="fld fld-c"><input id="c-c" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="000000"></div><p class="err" hidden></p></div>
+<button class="btn btn-blue btn-block" type="submit">Confirm</button>
+</form>
+
+<form class="auth-p" id="p-reset" action="#" novalidate hidden>
+<button class="btn btn-44 btn-white btn-ic auth-back" type="button" data-go="signin" aria-label="Back"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-back"/></svg></button>
+<div class="auth-hd"><h1 class="t auth-t">Reset the password</h1><p class="t p16 mu">Enter your email and we will send a link to set a new one</p></div>
+<div class="auth-f f"><label class="t p14 u5" for="r-m">Email</label><div class="fld"><input id="r-m" type="email" autocomplete="email" placeholder="name@example.com"></div><p class="err" hidden></p></div>
+<button class="btn btn-blue btn-block" type="submit">Send the link</button>
 </form>
 
 </div>
-</main>
-<footer class="ftr"><div class="container">
+</section></main>
+<footer class="ftr" id="footer"><div class="container">
 <div class="ftr-grid">
-<a class="logo" href="index.html"><b>UNIT.</b> BALI VILLAS</a>
-<nav class="ftr-col"><a class="t" href="catalog.html">Buy</a><a class="t" href="#wip">Rent</a><a class="t" href="catalog.html">New builds</a><a class="t" href="#wip">Services</a></nav>
-<nav class="ftr-col"><a class="t" href="catalog.html">Villas</a><a class="t" href="catalog.html">Apartments</a><a class="t" href="catalog.html">Houses</a><a class="t" href="catalog.html">Land</a></nav>
-<nav class="ftr-col"><a class="t" href="login.html#seller">List a property</a><a class="t" href="login.html">Sign in</a><a class="t" href="#wip">Contacts</a></nav>
+<a class="logo notranslate" translate="no" href="index.html" aria-label="UNIT. BALI VILLAS"><b>UNIT.</b> BALI VILLAS</a>
+<nav class="ftr-col"><a class="t" href="catalog.html?deal=buy">Buy</a><a class="t" href="catalog.html?deal=rent">Rent</a><a class="t" href="projects.html">New builds</a><a class="t" href="services.html">Services</a></nav>
+<nav class="ftr-col"><a class="t" href="catalog.html?type=villa">Villas</a><a class="t" href="catalog.html?type=apartment">Apartments</a><a class="t" href="catalog.html?type=house">Houses</a><a class="t" href="catalog.html?type=land">Land</a></nav>
+<nav class="ftr-col"><a class="t" href="add.html">List a property</a><a class="t" href="account.html">My account</a><button class="t" type="button" data-contact="">Contacts</button><button class="t" type="button" data-feedback>Leave your feedback</button></nav>
 </div>
-<p class="t p14 ftr-copy">© 2026 <b class="u5">UNIT.</b> BALI VILLAS</p>
+<p class="t p14 ftr-copy notranslate" translate="no">© 2026 <b class="u5">UNIT.</b> BALI VILLAS</p>
 </div></footer>
-<div class="wip" id="wip" role="dialog" aria-modal="true" aria-labelledby="wip-t" hidden><div class="wip-card">
-<h2 class="t wip-t" id="wip-t">Work In Progress</h2>
-<p class="t p16 mu">This page is not ready yet</p>
-<button class="btn btn-44 btn-white" type="button" data-close>Close</button>
-</div></div>
-<script src="assets/site.js" defer></script>
-<script src="assets/login.js" defer></script>
+<script src="assets/data.js?v=16" defer></script>
+<script src="assets/dict.js?v=16" defer></script>
+<script src="assets/ru.js?v=16" defer></script>
+<script src="assets/app.js?v=16" defer></script>
+<script src="assets/login.js?v=16" defer></script>
 </body>
 </html>

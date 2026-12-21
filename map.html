@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Property on the map of Bali | UNIT. BALI VILLAS</title>
+<meta name="description" content="All published Bali properties on one map">
+<link rel="icon" href="data:,">
+<link rel="preload" href="assets/fonts/hn-roman.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/hn-medium.woff2" as="font" type="font/woff2" crossorigin>
+<script src="assets/boot.js?v=16"></script>
+<link rel="stylesheet" href="assets/site.css?v=16">
+<link rel="stylesheet" href="assets/ui.css?v=16">
+<link rel="stylesheet" href="assets/filters.css?v=16">
+<link rel="stylesheet" href="assets/catalog.css?v=16">
+<link rel="stylesheet" href="assets/map.css?v=16">
+<link rel="stylesheet" href="assets/vendor/maplibre-gl.css?v=16">
+</head>
+<body class="mapp">
+<header class="hdr" id="hdr"><div class="hdr-in">
+<a class="logo notranslate" translate="no" href="index.html" aria-label="UNIT. BALI VILLAS"><b>UNIT.</b> BALI VILLAS</a>
+<nav class="nav" aria-label="Main"><a href="catalog.html?deal=buy">Buy</a><a href="catalog.html?deal=rent">Rent</a><a href="projects.html">New builds</a><a href="catalog.html?type=villa">Villas</a><a href="catalog.html?type=apartment">Apartments</a><a href="catalog.html?type=house">Houses</a><a href="catalog.html?type=land">Land</a><a href="services.html">Services</a></nav>
+<div class="hdr-r">
+<div class="lang-w"><button class="lang" type="button" aria-expanded="false" aria-label="Language and currency"><span><span data-lang-name>EN</span>, <span data-cur-name>USD</span></span><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-chev"/></svg></button>
+<div class="lang-p" hidden><p class="t p14 mu">Language</p><div class="seg seg-44 seg-w"><button type="button" data-lang="en" aria-pressed="true">English</button><button type="button" data-lang="ru" aria-pressed="false">Русский</button></div><p class="t p14 mu">Currency</p><div class="seg seg-44 seg-w"><button type="button" data-cur="usd" aria-pressed="true">USD</button><button type="button" data-cur="idr" aria-pressed="false">IDR</button></div><p class="t p12 mu notranslate" data-fx></p></div></div>
+<a class="btn btn-44 btn-ic hdr-fav" href="favourites.html" aria-label="Favourites"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-heart"/></svg><span class="fav-n" data-fav-n hidden></span></a>
+<a class="btn btn-44 btn-ghost" href="login.html">Sign in</a>
+<a class="btn btn-44 btn-blue" href="add.html">List a property</a>
+</div>
+<button class="burger" type="button" aria-label="Menu"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-burger"/></svg></button>
+</div></header>
+<main>
+<h1 class="sr" data-h1>Property in Bali</h1>
+<section class="mp-top" id="top"><div class="mp-in"><div class="fbar d-only" id="fbar">
+<div class="seg" role="group" aria-label="Deal"><button type="button" data-f="deal" data-v="all">All</button><button type="button" data-f="deal" data-v="buy">Buy</button><button type="button" data-f="deal" data-v="rent" data-ru="Снять">Rent</button></div>
+<div class="fb-i"><button class="sel" type="button" data-pop="pop-type"><span data-lbl="type">Property type</span><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-chev"/></svg></button></div>
+<div class="fb-i"><button class="sel" type="button" data-pop="pop-area"><span data-lbl="area">Bali area</span><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-chev"/></svg></button></div>
+<div class="fb-i"><button class="sel" type="button" data-pop="pop-price"><span data-lbl="price">Price</span><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-chev"/></svg></button></div>
+<div class="fb-i fb-3"><button class="sel" type="button" data-pop="pop-beds"><span data-lbl="beds">Bedrooms</span><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-chev"/></svg></button></div>
+<div class="fb-i fb-4"><button class="sel" type="button" data-pop="pop-own"><span data-lbl="own">Ownership</span><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-chev"/></svg></button></div>
+<button class="fbtn" type="button" data-af><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-sliders"/></svg><span>Filters</span><span class="badge" data-cnt hidden>0</span></button>
+</div><div class="m-ctl m-only"><button class="fbtn fbtn-44" type="button" data-af><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-sliders"/></svg><span>Filters</span><span class="badge" data-cnt hidden>0</span></button><div class="fb-i"><button class="btn btn-44 btn-white btn-ic" type="button" data-pop="pop-sort" aria-label="Sort"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-sort"/></svg></button></div><div class="view"><a class="chip" data-view="catalog" href="catalog.html">List</a><a class="chip on" data-view="map" href="map.html" aria-current="page">Map</a></div></div></div></section>
+<section class="mp-body" id="mapbody">
+<div class="mp-l"><div class="mp-bar"><h2 class="t h5" data-n aria-live="polite">57 properties</h2><div class="mp-tools d-only"><div class="fb-i"><button class="sel sel-44 cat-sort" type="button" data-pop="pop-sort"><span data-lbl="sort">Newest first</span><svg class="ic ic16" aria-hidden="true"><use href="assets/icons.svg#i-chev"/></svg></button></div><div class="view"><a class="chip" data-view="catalog" href="catalog.html">List</a><a class="chip on" data-view="map" href="map.html" aria-current="page">Map</a></div></div></div><div class="mp-list" data-results="map"></div></div>
+<div class="mp-m"><div id="map" class="map" data-map="big"></div><div class="mpop" id="mpop" hidden></div><div class="zoom"><button type="button" id="zin" aria-label="Zoom in"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-plus"/></svg></button><button type="button" id="zout" aria-label="Zoom out"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-minus"/></svg></button></div></div>
+<button class="btn mlist m-only" id="mlist" type="button"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-list"/></svg><span>Show the list</span></button>
+</section>
+</main>
+<div class="pop-f" id="pop-type" hidden><p class="t p16 u5">Property type</p><div class="chips"><button class="chip" type="button" data-f="type" data-v="villa">Villa</button><button class="chip" type="button" data-f="type" data-v="apartment">Apartment</button><button class="chip" type="button" data-f="type" data-v="house">House</button><button class="chip" type="button" data-f="type" data-v="land">Land</button><button class="chip" type="button" data-f="type" data-v="commercial">Commercial</button></div><div class="pf-foot"><button class="btn btn-44 btn-white" type="button" data-clr="type">Clear</button><button class="btn btn-44 btn-blue" type="button" data-shut data-show>Show properties</button></div></div>
+<div class="pop-f" id="pop-beds" hidden><p class="t p16 u5">Bedrooms</p><div class="chips"><button class="chip" type="button" data-f="beds" data-v="0">Studio</button><button class="chip" type="button" data-f="beds" data-v="1">1</button><button class="chip" type="button" data-f="beds" data-v="2">2</button><button class="chip" type="button" data-f="beds" data-v="3">3</button><button class="chip" type="button" data-f="beds" data-v="4">4+</button></div><div class="pf-foot"><button class="btn btn-44 btn-white" type="button" data-clr="beds">Clear</button><button class="btn btn-44 btn-blue" type="button" data-shut data-show>Show properties</button></div></div>
+<div class="pop-f" id="pop-own" hidden><p class="t p16 u5">Ownership</p><div class="chips"><button class="chip" type="button" data-f="own" data-v="leasehold">Leasehold</button><button class="chip" type="button" data-f="own" data-v="freehold">Freehold</button></div><p class="t p14 mu pf-hint">Leasehold is a long-term lease, freehold is full ownership of the land</p><div class="pf-foot"><button class="btn btn-44 btn-white" type="button" data-clr="own">Clear</button><button class="btn btn-44 btn-blue" type="button" data-shut data-show>Show properties</button></div></div>
+<div class="pop-f" id="pop-price" hidden>
+<p class="t p16 u5">Price</p>
+<div class="seg seg-44" role="group" aria-label="Currency"><button type="button" data-cur="usd" data-cs>USD</button><button type="button" data-cur="idr" data-cs>IDR</button></div>
+<div class="pf-range"><label class="fld"><input type="text" inputmode="numeric" placeholder="From" aria-label="Price from" data-price="min"></label><label class="fld"><input type="text" inputmode="numeric" placeholder="To" aria-label="Price to" data-price="max"></label></div>
+<div class="chips" data-pchips></div>
+<div class="pf-foot"><button class="btn btn-44 btn-white" type="button" data-clr="price">Clear</button><button class="btn btn-44 btn-blue" type="button" data-shut data-show>Show properties</button></div>
+</div>
+<div class="pop-f" id="pop-area" hidden>
+<p class="t p16 u5">Bali area</p>
+<label class="fld"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-search"/></svg><input type="search" placeholder="Search area" aria-label="Search area" data-area-q></label>
+<div class="pa-list"><label class="chk"><input type="checkbox" data-f="area" data-v="nuanu"><span>Nuanu</span></label>
+<label class="chk"><input type="checkbox" data-f="area" data-v="tabanan"><span>Tabanan</span></label>
+<label class="chk"><input type="checkbox" data-f="area" data-v="canggu"><span>Canggu</span></label>
+<label class="chk"><input type="checkbox" data-f="area" data-v="uluwatu"><span>Uluwatu</span></label>
+<label class="chk"><input type="checkbox" data-f="area" data-v="ubud"><span>Ubud</span></label>
+<label class="chk"><input type="checkbox" data-f="area" data-v="seminyak"><span>Seminyak</span></label>
+<label class="chk"><input type="checkbox" data-f="area" data-v="sanur"><span>Sanur</span></label>
+<label class="chk"><input type="checkbox" data-f="area" data-v="jimbaran"><span>Jimbaran</span></label>
+<label class="chk"><input type="checkbox" data-f="area" data-v="kuta"><span>Kuta</span></label>
+<label class="chk"><input type="checkbox" data-f="area" data-v="nusadua"><span>Nusa Dua</span></label></div>
+<div class="pf-foot"><button class="btn btn-44 btn-white" type="button" data-clr="area">Clear</button><button class="btn btn-44 btn-blue" type="button" data-shut data-show>Show properties</button></div>
+</div>
+<div class="pop-f pop-s" id="pop-sort" hidden><button type="button" data-f="sort" data-v="new">Newest first</button><button type="button" data-f="sort" data-v="cheap">Cheapest first</button><button type="button" data-f="sort" data-v="dear">Most expensive first</button><button type="button" data-f="sort" data-v="big">Largest first</button></div>
+
+<div class="af-wrap" id="all-filters" role="dialog" aria-modal="true" aria-labelledby="af-t" hidden>
+<div class="af">
+<div class="af-head"><h2 class="t af-t" id="af-t">All filters</h2><h2 class="t af-tm">Filters</h2><button class="btn btn-44 btn-white btn-ic af-x" type="button" data-shut aria-label="Close"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#i-close"/></svg></button></div>
+<div class="af-body">
+<div class="af-col">
+<div class="af-g"><p class="t lbl">Deal</p><div class="seg" role="group" aria-label="Deal"><button type="button" data-f="deal" data-v="all">All</button><button type="button" data-f="deal" data-v="buy">Buy</button><button type="button" data-f="deal" data-v="rent" data-ru="Снять">Rent</button></div></div>
+<div class="af-g"><p class="t lbl">Property type</p><div class="chips"><button class="chip" type="button" data-f="type" data-v="villa">Villa</button><button class="chip" type="button" data-f="type" data-v="apartment">Apartment</button><button class="chip" type="button" data-f="type" data-v="house">House</button><button class="chip" type="button" data-f="type" data-v="land">Land</button><button class="chip" type="button" data-f="type" data-v="commercial">Commercial</button></div></div>
+<div class="af-g af-m"><p class="t lbl">Bali area</p><div class="chips"><button class="chip" type="button" data-f="area" data-v="nuanu">Nuanu</button><button class="chip" type="button" data-f="area" data-v="tabanan">Tabanan</button><button class="chip" type="button" data-f="area" data-v="canggu">Canggu</button><button class="chip" type="button" data-f="area" data-v="uluwatu">Uluwatu</button><button class="chip" type="button" data-f="area" data-v="ubud">Ubud</button><button class="chip" type="button" data-f="area" data-v="seminyak">Seminyak</button><button class="chip" type="button" data-f="area" data-v="sanur">Sanur</button><button class="chip" type="button" data-f="area" data-v="jimbaran">Jimbaran</button><button class="chip" type="button" data-f="area" data-v="kuta">Kuta</button><button class="chip" type="button" data-f="area" data-v="nusadua">Nusa Dua</button></div></div>
+<div class="af-g"><p class="t lbl">Price</p>
+<div class="pf-range"><label class="fld"><input type="text" inputmode="numeric" placeholder="From" aria-label="Price from" data-price="min"></label><label class="fld"><input type="text" inputmode="numeric" placeholder="To" aria-label="Price to" data-price="max"></label></div>
+<div class="chips" data-pchips></div></div>
+<div class="af-g"><p class="t lbl">Area, m²</p><div class="pf-range"><label class="fld"><input type="text" inputmode="numeric" placeholder="From" aria-label="Area from" data-size="amin"></label><label class="fld"><input type="text" inputmode="numeric" placeholder="To" aria-label="Area to" data-size="amax"></label></div></div>
+</div>
+<div class="af-col">
+<div class="af-g"><p class="t lbl">Bedrooms</p><div class="chips"><button class="chip" type="button" data-f="beds" data-v="">Any</button><button class="chip" type="button" data-f="beds" data-v="0">Studio</button><button class="chip" type="button" data-f="beds" data-v="1">1</button><button class="chip" type="button" data-f="beds" data-v="2">2</button><button class="chip" type="button" data-f="beds" data-v="3">3</button><button class="chip" type="button" data-f="beds" data-v="4">4+</button></div></div>
+<div class="af-g"><p class="t lbl">Ownership</p><div class="chips"><button class="chip" type="button" data-f="own" data-v="leasehold">Leasehold</button><button class="chip" type="button" data-f="own" data-v="freehold">Freehold</button></div></div>
+<div class="af-g"><p class="t lbl">Status</p><div class="chips"><button class="chip" type="button" data-f="status" data-v="ready">Ready</button><button class="chip" type="button" data-f="status" data-v="building">Under construction</button></div></div>
+<div class="af-g"><p class="t lbl">Amenities</p><div class="chips"><button class="chip" type="button" data-f="am" data-v="pool">Private pool</button><button class="chip" type="button" data-f="am" data-v="ocean">Ocean view</button><button class="chip" type="button" data-f="am" data-v="furnished">Furnished</button><button class="chip" type="button" data-f="am" data-v="parking">Parking</button></div></div>
+<div class="af-g"><p class="t lbl">Project</p><div class="chips"><button class="chip" type="button" data-f="proj" data-v="bso">Black Sands Oasis</button></div></div>
+</div>
+</div>
+<div class="af-foot"><button class="btn btn-white" type="button" data-reset>Clear all</button><button class="btn btn-blue" type="button" data-shut data-show>Show properties</button></div>
+</div>
+</div>
+
+<script src="assets/vendor/maplibre-gl.js" defer></script>
+<script src="assets/data.js?v=16" defer></script>
+<script src="assets/dict.js?v=16" defer></script>
+<script src="assets/ru.js?v=16" defer></script>
+<script src="assets/app.js?v=16" defer></script>
+<script src="assets/catalog.js?v=16" defer></script>
+<script src="assets/map.js?v=16" defer></script>
+</body>
+</html>

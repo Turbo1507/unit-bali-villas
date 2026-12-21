@@ -3,7 +3,7 @@
 import { createRequire } from 'node:module';
 import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import http from 'node:http';
 import { fileURLToPath } from 'node:url';
-const require = createRequire('C:/Users/diman/.claude/агенты/дизайнер/qa/package.json');
+const require = createRequire(os.homedir() + '/.claude/агенты/дизайнер/qa/package.json');
 const puppeteer = require('puppeteer-core');
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const [out, pl = 'index', wl = '1440,390', full = '1'] = process.argv.slice(2);
@@ -15,7 +15,7 @@ const srv = http.createServer((q, r) => {
 }).listen(0);
 const port = srv.address().port;
 const prof = fs.mkdtempSync(path.join(os.tmpdir(), 'bv-'));
-const b = await puppeteer.launch({ executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe', headless: 'new', userDataDir: prof });
+const b = await puppeteer.launch({ executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', headless: 'new', userDataDir: prof });
 fs.mkdirSync(out, { recursive: true });
 const rep = [];
 for (const pg of pl.split(',')) for (const w of wl.split(',').map(Number)) {

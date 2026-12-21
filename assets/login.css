@@ -26,3 +26,8 @@
   .auth{background:var(--wh);padding:32px var(--gutter) 60px}
   .auth-card{width:100%;padding:0;border-radius:0}
 }
+.auth-2{display:flex;justify-content:space-between;gap:16px}
+.auth-f .err{margin-top:0}
+.fld-c input{letter-spacing:.3em;font-weight:500}
+.ph-cc{flex:none}
+.auth-ft button{font-size:inherit}

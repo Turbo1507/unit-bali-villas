@@ -5,69 +5,55 @@ import { fileURLToPath } from 'node:url';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const src = path.join(root, '_build', 'src');
 const I = (id, cls = '') => `<svg class="ic${cls ? ' ' + cls : ''}" aria-hidden="true"><use href="assets/icons.svg#i-${id}"/></svg>`;
-const NAV = [['Buy', 'catalog.html'], ['Rent', '#wip'], ['New builds', 'catalog.html'], ['Villas', 'catalog.html'], ['Apartments', 'catalog.html'], ['Houses', 'catalog.html'], ['Land', 'catalog.html'], ['Services', '#wip']];
-const hdr = photo => `<header class="hdr${photo ? ' hdr-on-photo' : ''}"><div class="hdr-in">
-<a class="logo" href="index.html" aria-label="UNIT. BALI VILLAS, home"><b>UNIT.</b> BALI VILLAS</a>
+const VER = '16';
+const head = (t, d, css) => `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>${t} | UNIT. BALI VILLAS</title>
+<meta name="description" content="${d}">
+<link rel="icon" href="data:,">
+<link rel="preload" href="assets/fonts/hn-roman.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/hn-medium.woff2" as="font" type="font/woff2" crossorigin>
+<script src="assets/boot.js?v=${VER}"></script>
+${['site', 'ui', ...css.split(',').filter(Boolean)].map(c => `<link rel="stylesheet" href="assets/${c}.css?v=${VER}">`).join('\n')}
+</head>`;
+const NAV = [['Buy', 'catalog.html?deal=buy'], ['Rent', 'catalog.html?deal=rent'], ['New builds', 'projects.html'], ['Villas', 'catalog.html?type=villa'], ['Apartments', 'catalog.html?type=apartment'], ['Houses', 'catalog.html?type=house'], ['Land', 'catalog.html?type=land'], ['Services', 'services.html']];
+const LOGO = '<a class="logo notranslate" translate="no" href="index.html" aria-label="UNIT. BALI VILLAS"><b>UNIT.</b> BALI VILLAS</a>';
+const hdr = photo => `<header class="hdr${photo ? ' hdr-on-photo' : ''}" id="hdr"><div class="hdr-in">
+${LOGO}
 <nav class="nav" aria-label="Main">${NAV.map(([t, h]) => `<a href="${h}">${t}</a>`).join('')}</nav>
 <div class="hdr-r">
-<a class="lang" href="#wip">EN${I('chev')}</a>
-<a class="btn btn-44 btn-ic" href="#wip" aria-label="Favourites">${I('heart')}</a>
+<div class="lang-w"><button class="lang" type="button" aria-expanded="false" aria-label="Language and currency"><span><span data-lang-name>EN</span>, <span data-cur-name>USD</span></span>${I('chev')}</button>
+<div class="lang-p" hidden><p class="t p14 mu">Language</p><div class="seg seg-44 seg-w"><button type="button" data-lang="en" aria-pressed="true">English</button><button type="button" data-lang="ru" aria-pressed="false">Русский</button></div><p class="t p14 mu">Currency</p><div class="seg seg-44 seg-w"><button type="button" data-cur="usd" aria-pressed="true">USD</button><button type="button" data-cur="idr" aria-pressed="false">IDR</button></div><p class="t p12 mu notranslate" data-fx></p></div></div>
+<a class="btn btn-44 btn-ic hdr-fav" href="favourites.html" aria-label="Favourites">${I('heart')}<span class="fav-n" data-fav-n hidden></span></a>
 <a class="btn btn-44 btn-ghost" href="login.html">Sign in</a>
-<a class="btn btn-44 btn-blue" href="login.html#seller">List a property</a>
+<a class="btn btn-44 btn-blue" href="add.html">List a property</a>
 </div>
-<button class="burger" type="button" data-wip aria-label="Menu">${I('burger')}</button>
+<button class="burger" type="button" aria-label="Menu">${I('burger')}</button>
 </div></header>`;
-const ftr = `<footer class="ftr"><div class="container">
+const ftr = `<footer class="ftr" id="footer"><div class="container">
 <div class="ftr-grid">
-<a class="logo" href="index.html"><b>UNIT.</b> BALI VILLAS</a>
-<nav class="ftr-col"><a class="t" href="catalog.html">Buy</a><a class="t" href="#wip">Rent</a><a class="t" href="catalog.html">New builds</a><a class="t" href="#wip">Services</a></nav>
-<nav class="ftr-col"><a class="t" href="catalog.html">Villas</a><a class="t" href="catalog.html">Apartments</a><a class="t" href="catalog.html">Houses</a><a class="t" href="catalog.html">Land</a></nav>
-<nav class="ftr-col"><a class="t" href="login.html#seller">List a property</a><a class="t" href="login.html">Sign in</a><a class="t" href="#wip">Contacts</a></nav>
+${LOGO}
+<nav class="ftr-col"><a class="t" href="catalog.html?deal=buy">Buy</a><a class="t" href="catalog.html?deal=rent">Rent</a><a class="t" href="projects.html">New builds</a><a class="t" href="services.html">Services</a></nav>
+<nav class="ftr-col"><a class="t" href="catalog.html?type=villa">Villas</a><a class="t" href="catalog.html?type=apartment">Apartments</a><a class="t" href="catalog.html?type=house">Houses</a><a class="t" href="catalog.html?type=land">Land</a></nav>
+<nav class="ftr-col"><a class="t" href="add.html">List a property</a><a class="t" href="account.html">My account</a><button class="t" type="button" data-contact="">Contacts</button><button class="t" type="button" data-feedback>Leave your feedback</button></nav>
 </div>
-<p class="t p14 ftr-copy">© 2026 <b class="u5">UNIT.</b> BALI VILLAS</p>
+<p class="t p14 ftr-copy notranslate" translate="no">© 2026 <b class="u5">UNIT.</b> BALI VILLAS</p>
 </div></footer>`;
-const wip = `<div class="wip" id="wip" role="dialog" aria-modal="true" aria-labelledby="wip-t" hidden><div class="wip-card">
-<h2 class="t wip-t" id="wip-t">Work In Progress</h2>
-<p class="t p16 mu">This page is not ready yet</p>
-<button class="btn btn-44 btn-white" type="button" data-close>Close</button>
-</div></div>`;
 const U = s => s.replace(/UNIT\./g, '<b class="u5">UNIT.</b>');
-// широкая карточка объекта (каталог, главная, ЖК, агентство)
-const card = d => {
-  const fx = [['bed', d.facts[0]], ['bath', d.facts[1]], ['area', d.facts[2]]].filter(x => x[1]);
-  return `<article class="lc">
-<a class="lc-gal" href="${d.href || 'listing.html'}" aria-label="${d.title}">
-<span class="ph lc-main"><img src="assets/img/${d.imgs[0]}" alt="" loading="lazy"></span>
-<span class="ph lc-th"><img src="assets/img/${d.imgs[1]}" alt="" loading="lazy"></span>
-<span class="ph lc-th"><img src="assets/img/${d.imgs[2]}" alt="" loading="lazy"></span>
-<span class="tag${d.tag === 'Reserved' ? ' tag-dark' : ''} lc-st">${d.tag || 'For sale'}</span>
-<span class="tag tag-plain lc-n">${d.n}</span>
-</a>
-<div class="lc-info">
-<a class="t p14 u5 mu lc-proj" href="${d.projHref || 'complex.html'}">${d.proj}</a>
-<div class="lc-tr"><h3 class="t lc-title"><a href="${d.href || 'listing.html'}">${d.title}</a></h3><span class="lc-loc lc-loc-m">${I('pin', 'ic16')}<span class="t p14">${d.loc}</span></span></div>
-<ul class="facts lc-facts">${fx.map(([i, t]) => `<li class="fact">${I(i)}<span>${t}</span></li>`).join('')}</ul>
-<p class="lc-loc lc-loc-d">${I('pin', 'ic16')}<span class="t p16">${d.loc}</span></p>
-<p class="t p16 lc-desc" data-clamp="3">${U(d.desc)}</p>
-<ul class="tags lc-tags">${d.tags.map(t => `<li class="tag">${t}</li>`).join('')}</ul>
-<a class="dev-chip lc-dev" href="agency.html"><span class="ava">U.</span><span><b class="u5">UNIT.</b>DEVELOPER</span>${I('chevR', 'ic16')}</a>
-</div>
-<div class="lc-side">
-<p class="lc-pr"><span class="t lc-price">${d.price}</span><span class="t p16 mu lc-idr">${d.idr}</span></p>
-<p class="t p14 mu lc-pm">${d.perm}</p>
-<div class="lc-btns"><a class="btn btn-44 btn-blue" href="${d.href || 'listing.html'}#contact">Contact developer</a><a class="btn btn-44 btn-white btn-ic" href="#wip" aria-label="Save to favourites">${I('heart')}</a></div>
-</div>
-</article>`;
-};
 for (const f of fs.readdirSync(src).filter(f => f.endsWith('.html'))) {
   let s = fs.readFileSync(path.join(src, f), 'utf8');
   s = s.replace(/<!--PART:([a-z0-9-]+)-->/g, (_, n) => fs.readFileSync(path.join(root, '_build', 'parts', n + '.html'), 'utf8'));
-  s = s.replace(/<!--LC:(\{[\s\S]*?\})-->/g, (_, j) => card(JSON.parse(j)));
-  s = s.replace('</title>', '</title>\n<link rel="icon" href="data:,">');
-  s = s.replace('<!--HDR:photo-->', hdr(true)).replace('<!--HDR-->', hdr(false)).replace('<!--FTR-->', ftr).replace('<!--WIP-->', wip);
+  s = s.replace('<!--HDR:photo-->', hdr(true)).replace('<!--HDR-->', hdr(false)).replace('<!--FTR-->', ftr).replace(/<!--JS(?::([a-z,]+))?-->/, (_, x) => ['data', 'dict', 'ru', 'app', ...(x ? x.split(',') : [])].map(n => `<script src="assets/${n}.js?v=${VER}" defer></script>`).join('\n'));
   s = s.replace(/\{\{i:([a-z0-9-]+)(?::([a-z0-9 -]+))?\}\}/g, (_, id, cls) => I(id, cls || ''));
+  s = s.replace(/<!--HEAD:([^|]+)\|([^|]+)\|([^>]*?)-->/, (_, t, d, css) => head(t, d, css));
+  s = s.replace(/\{\{i:([a-z0-9-]+)(?::([a-z0-9 -]+))?\}\}/gi, (_, id, cls) => I(id, cls || ''));
   const have = new Set(fs.readdirSync(src).filter(x => x.endsWith('.html')));
-  s = s.replace(/href="([a-z-]+.html)(#[a-z-]*)?"/g, (m, p) => have.has(p) ? m : 'href="#wip"');
+  s = s.replace(/href="([a-z-]+.html)(#[a-z-]*)?"/g, (m, p) => have.has(p) ? m : 'href="index.html"');
   fs.writeFileSync(path.join(root, f), s);
   console.log('ok', f, s.length);
 }

@@ -1,6 +1,5 @@
 /* фильтры: поповеры цены и района, окно «All filters», на телефоне — экран «Filters» */
-.fbar{display:grid;grid-template-columns:144px minmax(0,176fr) minmax(0,144fr) minmax(0,168fr) minmax(0,152fr) minmax(0,168fr) auto minmax(192px,auto);gap:8px;padding:8px;border-radius:15px;background:var(--st)}
-.fbar>*{position:relative}
+.fbar{padding:8px;border-radius:15px;background:var(--st)}
 .fbar .seg{padding:4px}
 .fbar .sel{min-width:0;width:100%}
 .fbar .sel>span{overflow:hidden;text-overflow:ellipsis}
