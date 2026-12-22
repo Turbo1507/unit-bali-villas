@@ -5,6 +5,8 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..'), M
 const srv = http.createServer((q, r) => { const f = path.join(root, decodeURIComponent(q.url.split('?')[0])); fs.readFile(f, (e, b) => { if (e) { r.writeHead(404); return r.end(); } r.writeHead(200, { 'content-type': M[f.split('.').pop()] || '' }); r.end(b); }); }).listen(0);
 const U = `http://localhost:${srv.address().port}/`;
 const b = await pp.launch({ executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', headless: 'new', args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader'] });
+// при любой ошибке закрыть браузер, чтобы не висел невидимый Chrome
+for (const s of ['uncaughtException', 'unhandledRejection']) process.on(s, async (e) => { console.error(e); await b.close().catch(() => {}); process.exit(1); });
 const res = []; const wait = ms => new Promise(r => setTimeout(r, ms));
 const only = process.argv[2]; // node _build/flow.mjs <начало названия>: только один сценарий
 const T = async (name, w, fn) => {

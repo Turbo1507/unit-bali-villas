@@ -16,6 +16,8 @@ const srv = http.createServer((q, r) => {
 const port = srv.address().port;
 const prof = fs.mkdtempSync(path.join(os.tmpdir(), 'bv-'));
 const b = await puppeteer.launch({ executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', headless: 'new', userDataDir: prof });
+// при любой ошибке закрыть браузер, чтобы не висел невидимый Chrome
+for (const s of ['uncaughtException', 'unhandledRejection']) process.on(s, async (e) => { console.error(e); await b.close().catch(() => {}); process.exit(1); });
 fs.mkdirSync(out, { recursive: true });
 const rep = [];
 for (const pg of pl.split(',')) for (const w of wl.split(',').map(Number)) {

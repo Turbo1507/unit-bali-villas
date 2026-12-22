@@ -7,6 +7,8 @@ const U = `http://localhost:${srv.address().port}/`, [out, pl, wl = '1440,390', 
 fs.mkdirSync(out, { recursive: true });
 const pages = (pl && pl !== 'all' ? pl : 'index,catalog,catalog?deal=rent,map,listing?id=p2,listing?id=26,complex,agency,projects,services,favourites,account,seller,add,moderation,login').split(',');
 const b = await pp.launch({ executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', headless: 'new', args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader'] });
+// при любой ошибке закрыть браузер, чтобы не висел невидимый Chrome
+for (const s of ['uncaughtException', 'unhandledRejection']) process.on(s, async (e) => { console.error(e); await b.close().catch(() => {}); process.exit(1); });
 const jobs = pages.flatMap(p => wl.split(',').map(w => [p, +w])), res = [];
 const work = async () => { let j; while ((j = jobs.shift())) { const [p, w] = j, c = await b.createBrowserContext(), g = await c.newPage(), bad = []; const n = p.replace(/[?=&]/g, '_') + '-' + w;
   try {
