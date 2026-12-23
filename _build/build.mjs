@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const src = path.join(root, '_build', 'src');
 const I = (id, cls = '') => `<svg class="ic${cls ? ' ' + cls : ''}" aria-hidden="true"><use href="assets/icons.svg#i-${id}"/></svg>`;
-const VER = '16';
+const VER = '18';
 const head = (t, d, css) => `<!doctype html>
 <html lang="en">
 <head>

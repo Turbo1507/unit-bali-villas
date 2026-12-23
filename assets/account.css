@@ -43,7 +43,7 @@
 .rd{position:relative;cursor:pointer}.rd input{position:absolute;opacity:0;inset:0}.rd span{display:flex;align-items:center;height:44px;padding:0 16px;border-radius:8px;background:var(--st);font-size:14px;font-weight:500;line-height:18px}.rd:hover span{background:#E4E4E3}.rd input:checked+span{background:var(--gr);color:var(--wh)}.rd input:focus-visible+span{outline:2px solid var(--bl);outline-offset:2px}
 .pics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.pic{height:120px;border-radius:10px}.pic .tag{position:absolute;left:8px;bottom:8px}.pic button{position:absolute;top:8px;right:8px;width:28px;height:28px;border-radius:7px;background:var(--wh);display:grid;place-items:center}
 .ab-n{text-align:right}
-#add-w>.empty{grid-column:1/-1}
+#add-w:has(>.empty){display:block}.mb[hidden]+.mos{margin-top:40px}
 @media (max-width:1279px) and (min-width:1024px){.sr-h{display:none}.mo{flex-wrap:wrap}.ad{gap:40px;grid-template-columns:240px minmax(0,1fr)}}
 @media (max-width:1023px){
   .ac-h{flex-direction:column;align-items:stretch}.ac-h+*{margin-top:24px}.ac-t .btn,.ac-t .seg{width:100%}

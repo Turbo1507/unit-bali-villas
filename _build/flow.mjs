@@ -83,6 +83,18 @@ await Promise.all([
     await click('#p-seller [data-accept]'); await click('#p-seller [type=submit]'); await fill('#c-c', '123456'); await Promise.all([g.waitForNavigation(), click('#p-code [type=submit]')]); await wait(200); ok('у нового продавца чужих нет', (await txt('#sell')).includes('No properties')); ok('в шапке кабинет', (await txt('.hdr')).includes('Account'));
   }),
   T('карта', 1440, async ({ g, ok, go, click, txt }) => { await go('map.html'); await g.waitForFunction(() => { const p = document.querySelector('#mpop'); return p && !p.hidden; }, { timeout: 20000 }); ok('метка 57', (await txt('.clu')) === '57'); ok('попап', (await txt('#mpop')).includes('Black Sands')); await click('[data-pop=pop-beds]'); await click('#pop-beds [data-v="4"]'); ok('метка следует фильтру', (await txt('.clu')) === '3'); }),
+  T('список сортировки', 390, async ({ g, ok, go, click, txt }) => {
+    await go('catalog.html'); await click('[data-pop=pop-sort]');
+    const r = await g.evaluate(() => { const e = document.querySelector('#pop-sort'), q = e.getBoundingClientRect(); return { l: q.left, w: q.width, b: innerHeight - q.bottom, all: e.scrollHeight <= e.clientHeight + 1, top: [...e.querySelectorAll('button')].every(x => { const p = x.getBoundingClientRect(); return e.contains(document.elementFromPoint(p.left + 20, p.top + p.height / 2)); }) }; });
+    ok('шторка снизу во всю ширину', r.l === 0 && r.w === 390 && Math.abs(r.b) < 1); ok('все пункты видны', r.all && r.top); await click('#pop-sort [data-v=cheap]'); ok('сортирует', (await txt('.lc-price')) === '$115,400');
+  }),
+  ...['en', 'ru'].flatMap(l => [1024, 1100, 1440].map(w => T(`списки ${l} ${w}`, w, async ({ g, ok, go, click }) => {
+    await go('catalog.html?lang=' + l); const bad = [];
+    for (const n of await g.evaluate(() => [...new Set([...document.querySelectorAll('[data-pop]')].filter(x => x.checkVisibility()).map(x => x.dataset.pop))])) {
+      await click(`[data-pop=${n}]`); const p = await g.evaluate(n => { const e = document.getElementById(n), q = e.getBoundingClientRect(); return e.checkVisibility() && q.left >= 0 && q.right <= innerWidth && e.scrollWidth <= e.clientWidth + 1 && e.scrollHeight <= e.clientHeight + 1; }, n); if (!p) bad.push(n); await g.reload(); await wait(200);
+    }
+    ok('целиком в экране ' + bad.join(', '), !bad.length);
+  }))),
   T('меню и вход', 390, async ({ g, ok, go, click, txt, fill }) => {
     await go('index.html'); await click('.burger'); ok('меню в один экран', await g.evaluate(() => { const c = document.querySelector('.mdl-c'); return c.scrollHeight <= c.clientHeight + 1; })); await Promise.all([g.waitForNavigation(), click('#mdl [data-lang=ru]')]); await wait(300); ok('русский', (await txt('h1')).includes('Найдите'));
     await go('login.html'); await fill('#in-id', 'a@b.co'); await click('#p-signin [type=submit]'); await fill('#c-c', '123456'); await Promise.all([g.waitForNavigation(), click('#p-code [type=submit]')]); ok('вход ведёт в кабинет', g.url().includes('account'));

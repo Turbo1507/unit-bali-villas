@@ -59,16 +59,16 @@ a,button,label,summary{-webkit-tap-highlight-color:transparent}
 @media (max-width:1099px){.fb-3{display:none}}
 .pop-f.pop-r{left:auto;right:0}
 .pf-hint{--lh:20px}
-.pop-s{width:240px;padding:8px;gap:0}
+.pop-f.pop-s{width:240px;padding:8px;gap:0}
 .pop-s button{height:44px;padding:0 12px;border-radius:8px;text-align:left;font-size:14px;line-height:18px}
 .pop-s button:hover{background:var(--st)}
 .pop-s button.on{font-weight:500;color:var(--bl)}
 .applied .btn{border-radius:8px}
 .pa-list{max-height:300px;overflow:auto}
 @media (max-width:1023px){
-  .pop-f{position:fixed;inset:auto 0 0;width:auto;border-radius:15px 15px 0 0;border-width:1px 0 0;z-index:70;padding-bottom:max(0px,env(safe-area-inset-bottom));max-height:85%;overflow:auto;box-shadow:0 0 0 1000px rgba(58,58,58,.5)}
+  .pop-f.pop-f{position:fixed;inset:auto 0 0;width:auto;border-radius:15px 15px 0 0;border-width:1px 0 0;z-index:70;padding-bottom:max(0px,env(safe-area-inset-bottom));max-height:85%;overflow:auto;box-shadow:0 0 0 1000px rgba(58,58,58,.5)}
   .pop-f.pop-r{left:0;right:0}
-  .pop-s{padding:16px 8px 24px}
+  .pop-f.pop-s{width:auto;padding:16px 8px 24px}
 }
 
 /* поиск на главной */
@@ -219,3 +219,5 @@ form.lead{display:flex;flex-direction:column;gap:16px}
 @media (max-width:1023px){.ads{gap:0}.ads button{min-width:44px}.ads .on{margin-right:8px}}
 @media (max-width:379px){.ads button{min-width:40px}}
 @media (hover:hover){.hdr:not(.hdr-on-photo) .lang:hover,.hdr:not(.hdr-on-photo) .hdr-fav:hover{color:var(--bl)}.hdr-on-photo .lang:hover,.hdr-on-photo .hdr-fav:hover{opacity:.7}.plan:hover{box-shadow:inset 0 0 0 1px var(--gr)}.dev-bare:hover .btn,.xd a:hover .btn{border-color:var(--gr)}.fld-s:hover{border-color:var(--gr)}.sr-ph:hover{opacity:.85}}
+@media (max-width:1023px){.pmain .note{margin:16px 0}.mb[hidden]+.mos{margin-top:24px}}
+.auth-p p.t,.empty .t{text-wrap:balance}

@@ -140,7 +140,7 @@
   .plan{height:320px}.plans{grid-template-columns:1fr;gap:8px}
   .inv{grid-template-columns:1fr 1fr}.inv-c{padding:20px 16px}.inv-c b{--fs:24px;--lh:28px}.inv-s b{--fs:18px;--lh:22px}
   .map{height:280px}.ps-b,.ps-bb{width:100%}.ps-bb{margin-top:24px}
-  .pside,.pmain-x .pside{position:static;padding:24px;gap:24px}.pside .lc-price,.pmain-x .pside .lc-price{--fs:28px;--lh:32px}.pside .lc-pr{margin:0;flex-wrap:wrap}
+  .pside,.pmain-x .pside{position:static;padding:24px;gap:24px}.pside .lc-price,.pmain-x .pside .lc-price{--fs:28px;--lh:32px}.pside .lc-pr{margin:0;flex-wrap:wrap}.pside .lc-pr2{margin-top:16px}
   .xh,.xh-ag{height:auto;min-height:760px;display:flex}.xh-in{height:auto;padding:72px 0 24px;gap:80px}.xh-t .btn{display:none}
   .xh-b{flex-direction:column;align-items:stretch;gap:24px}.xh-l{max-width:none}.xh-l .h1,.ag-n .h1{--fs:36px;--lh:40px;--mb:16px}.ag-n .h1{--mb:0px}.xh-l .lead{--lh:22px}
   .xh-f{display:grid;grid-template-columns:1fr 1fr;gap:24px 16px;margin-top:32px;width:100%}.xh-f dt{font-size:20px;line-height:16px}.xh-f dd{margin-top:12px;line-height:14px}
